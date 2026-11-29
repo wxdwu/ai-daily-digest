@@ -1,65 +1,5 @@
 {
   "items": {
-    "bb14daf1a51415066fd4": {
-      "url": "https://blogs.nvidia.cn/blog/local-ai-rtx-spark-laptops-updates-models-agents-games/",
-      "title": "纤薄全能：NVIDIA RTX Spark 笔记本电脑迎来全新模型、智能体工具与游戏",
-      "seen_at": "2026-10-30T02:12:11.446924+00:00",
-      "run_date": "2026-10-30"
-    },
-    "ade9692f02b8a2c8f582": {
-      "url": "https://www.infoq.cn/article/Lg6RgMudjiWIVQllmz8a?utm_source=rss&utm_medium=article",
-      "title": "微软承诺将 Maia 推向数吉瓦级推理部署，但其效率指标引发质疑",
-      "seen_at": "2026-10-30T02:12:11.446924+00:00",
-      "run_date": "2026-10-30"
-    },
-    "24c7bfcdf2041ae11b13": {
-      "url": "https://blogs.nvidia.cn/blog/european-financial-services-organizations-open-models-proprietary-intelligence/",
-      "title": "欧洲领先的金融服务机构正借助开放模型构建专属智能",
-      "seen_at": "2026-10-30T02:12:11.446924+00:00",
-      "run_date": "2026-10-30"
-    },
-    "696afeddec9b59338c8a": {
-      "url": "https://aws.amazon.com/cn/blogs/china/validation-coreapi-aws-continuum-practice/",
-      "title": "从代码自查到渗透验证：Coreapi 的 AWS Continuum 实践",
-      "seen_at": "2026-10-30T02:12:11.446924+00:00",
-      "run_date": "2026-10-30"
-    },
-    "079dd72e571e1b914a98": {
-      "url": "https://www.infoq.cn/article/tFaOHgBe8ENwteobTsLV?utm_source=rss&utm_medium=article",
-      "title": "天数智芯公布天垓300实测数据：部分推理场景达到H200水平，端侧对标Thor T5000",
-      "seen_at": "2026-10-30T02:12:11.446924+00:00",
-      "run_date": "2026-10-30"
-    },
-    "04bd9e41ee6bf24b3c63": {
-      "url": "https://www.infoq.cn/article/tsyyFmCmzphHw4gWy7Fo?utm_source=rss&utm_medium=article",
-      "title": "生产级 AI：隐性故障、工程落地与智能体治理",
-      "seen_at": "2026-10-30T02:12:11.446924+00:00",
-      "run_date": "2026-10-30"
-    },
-    "6d136629dd2e4b535128": {
-      "url": "https://www.infoq.cn/article/dXwHCW7kjGX1kjPqtla9?utm_source=rss&utm_medium=article",
-      "title": "谷歌赢了 AI 排行榜，却没赢下华尔街：Gemini 4 Carbon 登顶背后的昂贵代价",
-      "seen_at": "2026-10-30T02:12:11.446924+00:00",
-      "run_date": "2026-10-30"
-    },
-    "3d24e64388fee3fbb361": {
-      "url": "https://www.qbitai.com/2026/10/506281.html",
-      "title": "文远知行001号员工带队，景烁科技首轮融资数千万美元",
-      "seen_at": "2026-10-30T02:12:11.446924+00:00",
-      "run_date": "2026-10-30"
-    },
-    "b4ca0bd7a48c8467879d": {
-      "url": "https://aws.amazon.com/cn/blogs/china/using-amazon-bedrock-request-metadata-augmented-model/",
-      "title": "使用 Amazon Bedrock Request Metadata 增强您的模型调用追踪与成本分析能力",
-      "seen_at": "2026-10-30T02:12:11.446924+00:00",
-      "run_date": "2026-10-30"
-    },
-    "19ff1b1637f470ac8148": {
-      "url": "https://www.qbitai.com/2026/10/505934.html",
-      "title": "刚刚，扩散模型杀进Agent主场！350亿参数，速度比Jev快一倍",
-      "seen_at": "2026-10-30T02:12:11.446924+00:00",
-      "run_date": "2026-10-30"
-    },
     "b5b4aa56af3094b33555": {
       "url": "https://www.qbitai.com/2026/10/506674.html",
       "title": "Claude新模型曝光：新Fable，新Opus…",
@@ -1319,7 +1259,37 @@
       "title": "如何在Postgres上实现无需外部编排器的持久化工作流",
       "seen_at": "2026-11-28T04:22:22.994042+00:00",
       "run_date": "2026-11-28"
+    },
+    "6ba8d7d96b36d5caecfa": {
+      "url": "https://www.qbitai.com/2026/11/513535.html",
+      "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+      "seen_at": "2026-11-29T03:21:26.611747+00:00",
+      "run_date": "2026-11-29"
+    },
+    "f18e450092747ba43ea8": {
+      "url": "https://www.qbitai.com/2026/11/513428.html",
+      "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
+      "seen_at": "2026-11-29T03:21:26.611747+00:00",
+      "run_date": "2026-11-29"
+    },
+    "07198e4c698a88b19151": {
+      "url": "https://www.infoq.cn/article/MrxlyksI1KxvEKLuCg5P?utm_source=rss&utm_medium=article",
+      "title": "谷歌发布新一代 TPU，开发者：真正重要的不是芯片",
+      "seen_at": "2026-11-29T03:21:26.611747+00:00",
+      "run_date": "2026-11-29"
+    },
+    "66c4770cede727b8c789": {
+      "url": "https://www.infoq.cn/article/PdhfyXFhNVWNK5055l2H?utm_source=rss&utm_medium=article",
+      "title": "Netflix将GPU可靠性视为分布式系统的问题",
+      "seen_at": "2026-11-29T03:21:26.611747+00:00",
+      "run_date": "2026-11-29"
+    },
+    "2f177d6233bd5d63cb72": {
+      "url": "https://www.infoq.cn/article/oCd3rsle0TZvPLRwRdXY?utm_source=rss&utm_medium=article",
+      "title": "Snowflake 实时分析：流式摄取、实时更新与低延迟查询 ｜ 技术趋势",
+      "seen_at": "2026-11-29T03:21:26.611747+00:00",
+      "run_date": "2026-11-29"
     }
   },
-  "updated_at": "2026-11-28T04:22:22.994042+00:00"
+  "updated_at": "2026-11-29T03:21:26.611747+00:00"
 }
