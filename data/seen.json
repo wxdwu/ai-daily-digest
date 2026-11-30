@@ -1,59 +1,5 @@
 {
   "items": {
-    "b5b4aa56af3094b33555": {
-      "url": "https://www.qbitai.com/2026/10/506674.html",
-      "title": "Claude新模型曝光：新Fable，新Opus…",
-      "seen_at": "2026-10-31T01:54:33.926177+00:00",
-      "run_date": "2026-10-31"
-    },
-    "e2e2eb337603ee96794d": {
-      "url": "https://www.infoq.cn/article/ZolBIJdvK5Icdqg6FB0X?utm_source=rss&utm_medium=article",
-      "title": "超节点火了一年后，“算力不够就加机器”的扩张逻辑正在被改写",
-      "seen_at": "2026-10-31T01:54:33.926177+00:00",
-      "run_date": "2026-10-31"
-    },
-    "77eb0a3657fd3aa66f21": {
-      "url": "https://www.infoq.cn/article/FJqN3mFVyN1lMqHOiegs?utm_source=rss&utm_medium=article",
-      "title": "谷歌推出 EnvHarness，支持自进化智能体动态环境学习",
-      "seen_at": "2026-10-31T01:54:33.926177+00:00",
-      "run_date": "2026-10-31"
-    },
-    "2790df62941702f8151c": {
-      "url": "https://www.infoq.cn/article/UNli8x0wc8XUNjI5ETya?utm_source=rss&utm_medium=article",
-      "title": "Chainguard 推出面向 AI 编码智能体的安全工作区与安全校验能力",
-      "seen_at": "2026-10-31T01:54:33.926177+00:00",
-      "run_date": "2026-10-31"
-    },
-    "8998bcc4d176f8322e04": {
-      "url": "https://www.infoq.cn/article/A8YgLsG4VOhoJkUVq9Jq?utm_source=rss&utm_medium=article",
-      "title": ".NET 11 第 2 个候选版本发布，带来生产环境部署许可以及针对库、F#、MAUI 和 WinForms 的更新",
-      "seen_at": "2026-10-31T01:54:33.926177+00:00",
-      "run_date": "2026-10-31"
-    },
-    "c12b822acda4c9e002e9": {
-      "url": "https://www.infoq.cn/article/pwQAXtApbhdQRN2vQfdS?utm_source=rss&utm_medium=article",
-      "title": "希望这不会拖慢创新：DuckLabs 被收购，社区既高兴又警惕",
-      "seen_at": "2026-10-31T01:54:33.926177+00:00",
-      "run_date": "2026-10-31"
-    },
-    "63b26de3cb6c9bffec65": {
-      "url": "https://www.qbitai.com/2026/10/506554.html",
-      "title": "STEPX Neo 发布两周即迎首次升级，智能体能力持续释放",
-      "seen_at": "2026-10-31T01:54:33.926177+00:00",
-      "run_date": "2026-10-31"
-    },
-    "da535d9df15e71316ac7": {
-      "url": "https://www.qbitai.com/2026/10/506550.html",
-      "title": "中国MaaS市场TOP2，商汤大装置再度蝉联",
-      "seen_at": "2026-10-31T01:54:33.926177+00:00",
-      "run_date": "2026-10-31"
-    },
-    "c8da76521ea939758a3d": {
-      "url": "https://www.qbitai.com/2026/10/506544.html",
-      "title": "AI安全是AI规模化应用“加速器”",
-      "seen_at": "2026-10-31T01:54:33.926177+00:00",
-      "run_date": "2026-10-31"
-    },
     "e32d462217797b009ac6": {
       "url": "https://www.infoq.cn/article/acC46slIVKJg1O0ac8w4?utm_source=rss&utm_medium=article",
       "title": "当AI从“会想”走向“会干”——腾讯云与英特尔共筑Agentic AI执行新底座",
@@ -1289,7 +1235,31 @@
       "title": "Snowflake 实时分析：流式摄取、实时更新与低延迟查询 ｜ 技术趋势",
       "seen_at": "2026-11-29T03:21:26.611747+00:00",
       "run_date": "2026-11-29"
+    },
+    "840ee6201c80c5bf881d": {
+      "url": "https://www.qbitai.com/2026/11/513627.html",
+      "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
+      "seen_at": "2026-11-30T03:49:12.366508+00:00",
+      "run_date": "2026-11-30"
+    },
+    "c71efc69d02c24f7c859": {
+      "url": "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7?utm_source=rss&utm_medium=article",
+      "title": "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
+      "seen_at": "2026-11-30T03:49:12.366508+00:00",
+      "run_date": "2026-11-30"
+    },
+    "643be36416e25f3533cb": {
+      "url": "https://www.infoq.cn/article/SIbrDUHW0RWVoNaKDGbA?utm_source=rss&utm_medium=article",
+      "title": "微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端",
+      "seen_at": "2026-11-30T03:49:12.366508+00:00",
+      "run_date": "2026-11-30"
+    },
+    "f9c893d0eacaa51bd659": {
+      "url": "https://www.qbitai.com/2026/11/513642.html",
+      "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
+      "seen_at": "2026-11-30T03:49:12.366508+00:00",
+      "run_date": "2026-11-30"
     }
   },
-  "updated_at": "2026-11-29T03:21:26.611747+00:00"
+  "updated_at": "2026-11-30T03:49:12.366508+00:00"
 }
