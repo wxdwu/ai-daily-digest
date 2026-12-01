@@ -1,47 +1,5 @@
 {
   "items": {
-    "e32d462217797b009ac6": {
-      "url": "https://www.infoq.cn/article/acC46slIVKJg1O0ac8w4?utm_source=rss&utm_medium=article",
-      "title": "当AI从“会想”走向“会干”——腾讯云与英特尔共筑Agentic AI执行新底座",
-      "seen_at": "2026-11-01T01:34:00.594452+00:00",
-      "run_date": "2026-11-01"
-    },
-    "105f2f04cbca959d5588": {
-      "url": "https://www.qbitai.com/2026/10/506866.html",
-      "title": "世界模型首次指导设计芯片！超大核NPU700TOPS，99%算力可用",
-      "seen_at": "2026-11-01T01:34:00.594452+00:00",
-      "run_date": "2026-11-01"
-    },
-    "843005418ef4f220bcfe": {
-      "url": "https://www.infoq.cn/article/HHgKMMKa8BNZYQuMFSMS?utm_source=rss&utm_medium=article",
-      "title": "AI 编程导师挑战低端 Android 手机！不用服务器，Python 和 SQL 直接在浏览器里运行",
-      "seen_at": "2026-11-01T01:34:00.594452+00:00",
-      "run_date": "2026-11-01"
-    },
-    "badf7442a4aee0beaf1f": {
-      "url": "https://www.qbitai.com/2026/10/506855.html",
-      "title": "刚刚，Claude宣布取消5小时限制！首批Ultra用户已「解封」",
-      "seen_at": "2026-11-01T01:34:00.594452+00:00",
-      "run_date": "2026-11-01"
-    },
-    "b36498cc9897e93a8b26": {
-      "url": "https://www.infoq.cn/article/O6mtiB7FVd0VSDHJe348?utm_source=rss&utm_medium=article",
-      "title": "EmbeddingGemma 2：Google 把五种模态塞进同一个向量空间",
-      "seen_at": "2026-11-01T01:34:00.594452+00:00",
-      "run_date": "2026-11-01"
-    },
-    "764d76ad2d58bfab731a": {
-      "url": "https://www.qbitai.com/2026/10/506785.html",
-      "title": "AI零帧起手写算子，反超DeepSeek人类手写巅峰：快了9.8%！",
-      "seen_at": "2026-11-01T01:34:00.594452+00:00",
-      "run_date": "2026-11-01"
-    },
-    "4db0954c8d5106c110f5": {
-      "url": "https://www.qbitai.com/2026/10/506819.html",
-      "title": "榜一，拿来吧你！智元这波双模型杀穿多榜榜单",
-      "seen_at": "2026-11-01T01:34:00.594452+00:00",
-      "run_date": "2026-11-01"
-    },
     "7d6ab8a69d71c6cae528": {
       "url": "https://www.qbitai.com/2026/11/507038.html",
       "title": "Claude紧急叫停！暗改Harness禁止逆向游戏",
@@ -1259,7 +1217,55 @@
       "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
       "seen_at": "2026-11-30T03:49:12.366508+00:00",
       "run_date": "2026-11-30"
+    },
+    "63f9ac4055acc843af54": {
+      "url": "https://www.qbitai.com/2026/12/514239.html",
+      "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
+      "seen_at": "2026-12-01T11:17:25.046196+00:00",
+      "run_date": "2026-12-01"
+    },
+    "4f5cad5545175c741aad": {
+      "url": "https://www.qbitai.com/2026/12/514071.html",
+      "title": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
+      "seen_at": "2026-12-01T11:17:25.046196+00:00",
+      "run_date": "2026-12-01"
+    },
+    "24b074f585c47a618e46": {
+      "url": "https://www.qbitai.com/2026/12/514133.html",
+      "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+      "seen_at": "2026-12-01T11:17:25.046196+00:00",
+      "run_date": "2026-12-01"
+    },
+    "f7fee89b5fe85e085f69": {
+      "url": "https://blogs.nvidia.cn/blog/local-ai-openshell-rtx-spark-gtc-dc/",
+      "title": "NVIDIA 本地 AI 最新进展：8 台 DGX Spark 组建集群，NVIDIA RTX Spark 系统现可运行 Linux 实验性发行版",
+      "seen_at": "2026-12-01T11:17:25.046196+00:00",
+      "run_date": "2026-12-01"
+    },
+    "967402cf59bd275586f6": {
+      "url": "https://www.qbitai.com/2026/12/514115.html",
+      "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
+      "seen_at": "2026-12-01T11:17:25.046196+00:00",
+      "run_date": "2026-12-01"
+    },
+    "26130daf0576b8f5c4b5": {
+      "url": "https://www.infoq.cn/article/1t8iBPzjiZ2yAixeRQt7?utm_source=rss&utm_medium=article",
+      "title": "智能体系统的风险归因与防御｜AICon北京",
+      "seen_at": "2026-12-01T11:17:25.046196+00:00",
+      "run_date": "2026-12-01"
+    },
+    "edd7af1f8e1022071272": {
+      "url": "https://www.qbitai.com/2026/11/513919.html",
+      "title": "70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时",
+      "seen_at": "2026-12-01T11:17:25.046196+00:00",
+      "run_date": "2026-12-01"
+    },
+    "cab73f6ca0078ad2970c": {
+      "url": "https://www.infoq.cn/article/y4HX42UICFaJpPV1rkhE?utm_source=rss&utm_medium=article",
+      "title": "模型学会了用户意图，还是记住了房源？Airbnb 的评估引发质疑",
+      "seen_at": "2026-12-01T11:17:25.046196+00:00",
+      "run_date": "2026-12-01"
     }
   },
-  "updated_at": "2026-11-30T03:49:12.366508+00:00"
+  "updated_at": "2026-12-01T11:17:25.046196+00:00"
 }
