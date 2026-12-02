@@ -1,23 +1,5 @@
 {
   "items": {
-    "7d6ab8a69d71c6cae528": {
-      "url": "https://www.qbitai.com/2026/11/507038.html",
-      "title": "Claude紧急叫停！暗改Harness禁止逆向游戏",
-      "seen_at": "2026-11-02T01:56:17.612332+00:00",
-      "run_date": "2026-11-02"
-    },
-    "2a1f985e801a0d6365b8": {
-      "url": "https://www.qbitai.com/2026/11/507031.html",
-      "title": "清华姚期智团队新作：代数世界模型，让AI像牛顿一样思考",
-      "seen_at": "2026-11-02T01:56:17.612332+00:00",
-      "run_date": "2026-11-02"
-    },
-    "7aed641735fcdf324957": {
-      "url": "https://www.qbitai.com/2026/10/506904.html",
-      "title": "刚刚，DeepSeek重磅开源：Agent底座架构！",
-      "seen_at": "2026-11-02T01:56:17.612332+00:00",
-      "run_date": "2026-11-02"
-    },
     "3195ee0e8dd3ff46b2fb": {
       "url": "https://www.qbitai.com/2026/11/507322.html",
       "title": "MIT：GPT-6 Astra能直接修改Qwen权重，数学能力暴涨6倍",
@@ -1265,7 +1247,67 @@
       "title": "模型学会了用户意图，还是记住了房源？Airbnb 的评估引发质疑",
       "seen_at": "2026-12-01T11:17:25.046196+00:00",
       "run_date": "2026-12-01"
+    },
+    "e983c20092adb5e6a8cb": {
+      "url": "https://www.qbitai.com/2026/12/514404.html",
+      "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+      "seen_at": "2026-12-02T17:54:49.723375+00:00",
+      "run_date": "2026-12-03"
+    },
+    "bb382a9fa8b2a5f2eb6b": {
+      "url": "https://www.infoq.cn/article/FcdHdIKS3efQBtf3Qjro?utm_source=rss&utm_medium=article",
+      "title": "影视飓风给大模型出了一道调色题，11 个顶尖模型集体翻车",
+      "seen_at": "2026-12-02T17:54:49.723375+00:00",
+      "run_date": "2026-12-03"
+    },
+    "aeafd0084f3636ea81a9": {
+      "url": "https://www.infoq.cn/article/KqlfZkVuG4yYf2kZBzsx?utm_source=rss&utm_medium=article",
+      "title": "语音大模型调用量增长背后，企业的语音需求变了",
+      "seen_at": "2026-12-02T17:54:49.723375+00:00",
+      "run_date": "2026-12-03"
+    },
+    "23fd27886143779f3fca": {
+      "url": "https://www.infoq.cn/article/RyGJNOKyhxROuw17mjb8?utm_source=rss&utm_medium=article",
+      "title": "Anthropic 详解 Claude Code 如何利用 AI 实现代码评审自动化",
+      "seen_at": "2026-12-02T17:54:49.723375+00:00",
+      "run_date": "2026-12-03"
+    },
+    "f77152c0d040529b8a03": {
+      "url": "https://www.qbitai.com/2026/12/514331.html",
+      "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
+      "seen_at": "2026-12-02T17:54:49.723375+00:00",
+      "run_date": "2026-12-03"
+    },
+    "06a4503ee955c92ccd32": {
+      "url": "https://www.infoq.cn/article/aQa7Yav6GZICg5KhihtW?utm_source=rss&utm_medium=article",
+      "title": "Quick BI 数据分析智能体的可靠工程实践",
+      "seen_at": "2026-12-02T17:54:49.723375+00:00",
+      "run_date": "2026-12-03"
+    },
+    "d47bcc208b6a4037ec30": {
+      "url": "https://www.infoq.cn/article/9uzbbB9UVpvkRs5wgKXc?utm_source=rss&utm_medium=article",
+      "title": "Discord 采用 Zed 的 GPU 加速渲染框架，使用 Rust 重写桌面与移动端客户端",
+      "seen_at": "2026-12-02T17:54:49.723375+00:00",
+      "run_date": "2026-12-03"
+    },
+    "5e744cf6c048a7ae5cf9": {
+      "url": "https://www.qbitai.com/2026/12/514400.html",
+      "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+      "seen_at": "2026-12-02T17:54:49.723375+00:00",
+      "run_date": "2026-12-03"
+    },
+    "4e56dbbd39ea82413255": {
+      "url": "https://www.infoq.cn/article/SA6Z38zWz6WxFIzmdoO5?utm_source=rss&utm_medium=article",
+      "title": "黑粉头子都表示“Gemini真香”，DeepMind 后训练掌门人揭秘：10 万人肉实战喂出的谷歌翻身仗",
+      "seen_at": "2026-12-02T17:54:49.723375+00:00",
+      "run_date": "2026-12-03"
+    },
+    "24ff19a0e00065379f1d": {
+      "url": "https://www.infoq.cn/article/4vFAyqkyFFlgTZossQqF?utm_source=rss&utm_medium=article",
+      "title": "Motubrain 2.0 全家桶开源：模型、真机数据外，生数科技连训练经验都公开了",
+      "seen_at": "2026-12-02T17:54:49.723375+00:00",
+      "run_date": "2026-12-03"
     }
   },
-  "updated_at": "2026-12-01T11:17:25.046196+00:00"
+  "updated_at": "2026-12-02T17:54:49.723375+00:00"
 }

@@ -1,10 +1,12 @@
-大模型与 AI Agent 成为今日焦点
+大模型与 AI 最新动态 成为今日焦点
 
-1. [自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry](https://www.qbitai.com/2026/12/514239.html)
-2. [让物理AI走进车间，亿脑万象工业大模型在联合国全球首发](https://www.qbitai.com/2026/12/514071.html)
-3. [把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了](https://www.qbitai.com/2026/12/514133.html)
-4. [NVIDIA 本地 AI 最新进展：8 台 DGX Spark 组建集群，NVIDIA RTX Spark 系统现可运行 Linux 实验性发行版](https://blogs.nvidia.cn/blog/local-ai-openshell-rtx-spark-gtc-dc/)
-5. [密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证](https://www.qbitai.com/2026/12/514115.html)
-6. [智能体系统的风险归因与防御｜AICon北京](https://www.infoq.cn/article/1t8iBPzjiZ2yAixeRQt7?utm_source=rss&utm_medium=article)
-7. [70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时](https://www.qbitai.com/2026/11/513919.html)
-8. [模型学会了用户意图，还是记住了房源？Airbnb 的评估引发质疑](https://www.infoq.cn/article/y4HX42UICFaJpPV1rkhE?utm_source=rss&utm_medium=article)
+1. [刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了](https://www.qbitai.com/2026/12/514404.html)
+2. [影视飓风给大模型出了一道调色题，11 个顶尖模型集体翻车](https://www.infoq.cn/article/FcdHdIKS3efQBtf3Qjro?utm_source=rss&utm_medium=article)
+3. [语音大模型调用量增长背后，企业的语音需求变了](https://www.infoq.cn/article/KqlfZkVuG4yYf2kZBzsx?utm_source=rss&utm_medium=article)
+4. [Anthropic 详解 Claude Code 如何利用 AI 实现代码评审自动化](https://www.infoq.cn/article/RyGJNOKyhxROuw17mjb8?utm_source=rss&utm_medium=article)
+5. [黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent](https://www.qbitai.com/2026/12/514331.html)
+6. [Quick BI 数据分析智能体的可靠工程实践](https://www.infoq.cn/article/aQa7Yav6GZICg5KhihtW?utm_source=rss&utm_medium=article)
+7. [Discord 采用 Zed 的 GPU 加速渲染框架，使用 Rust 重写桌面与移动端客户端](https://www.infoq.cn/article/9uzbbB9UVpvkRs5wgKXc?utm_source=rss&utm_medium=article)
+8. [OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型](https://www.qbitai.com/2026/12/514400.html)
+9. [黑粉头子都表示“Gemini真香”，DeepMind 后训练掌门人揭秘：10 万人肉实战喂出的谷歌翻身仗](https://www.infoq.cn/article/SA6Z38zWz6WxFIzmdoO5?utm_source=rss&utm_medium=article)
+10. [Motubrain 2.0 全家桶开源：模型、真机数据外，生数科技连训练经验都公开了](https://www.infoq.cn/article/4vFAyqkyFFlgTZossQqF?utm_source=rss&utm_medium=article)
