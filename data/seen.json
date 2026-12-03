@@ -1,59 +1,5 @@
 {
   "items": {
-    "3195ee0e8dd3ff46b2fb": {
-      "url": "https://www.qbitai.com/2026/11/507322.html",
-      "title": "MIT：GPT-6 Astra能直接修改Qwen权重，数学能力暴涨6倍",
-      "seen_at": "2026-11-03T03:45:11.194287+00:00",
-      "run_date": "2026-11-03"
-    },
-    "a76be1ec8ad848d818fe": {
-      "url": "https://www.qbitai.com/2026/11/507225.html",
-      "title": "OpenAI重写大模型法则，第一条：忠于人类！！",
-      "seen_at": "2026-11-03T03:45:11.194287+00:00",
-      "run_date": "2026-11-03"
-    },
-    "955a15420c24d814118f": {
-      "url": "https://www.infoq.cn/article/h1310kHD9CWD1mO8aTAc?utm_source=rss&utm_medium=article",
-      "title": "从英伟达到 Pika，硅谷巨头为何“反向借力”这个国产模型？",
-      "seen_at": "2026-11-03T03:45:11.194287+00:00",
-      "run_date": "2026-11-03"
-    },
-    "992d095cefb01a647314": {
-      "url": "https://www.qbitai.com/2026/11/507082.html",
-      "title": "GPT-6.2 Astra开启灰测！Claude Mythos 5.5同日曝光",
-      "seen_at": "2026-11-03T03:45:11.194287+00:00",
-      "run_date": "2026-11-03"
-    },
-    "fe33ff7467257463fd73": {
-      "url": "https://www.infoq.cn/article/WpTNht7guarWEyejJFV6?utm_source=rss&utm_medium=article",
-      "title": "ChatGPT Pro 额度翻倍：是让步，不是福利？",
-      "seen_at": "2026-11-03T03:45:11.194287+00:00",
-      "run_date": "2026-11-03"
-    },
-    "7c59fb5a5d6fbd263fc6": {
-      "url": "https://www.infoq.cn/article/X8cwbyO4O3tS1jTTdtBq?utm_source=rss&utm_medium=article",
-      "title": "TornadoVM 7 支持 Java 应用程序运行原生 GPU 工作负载",
-      "seen_at": "2026-11-03T03:45:11.194287+00:00",
-      "run_date": "2026-11-03"
-    },
-    "d4681e3b95f7b766b3c0": {
-      "url": "https://www.infoq.cn/article/WmlATgJudjwPKqHf4QgX?utm_source=rss&utm_medium=article",
-      "title": "CI 出错后，谁来把关？Buildkite 的智能体新思路",
-      "seen_at": "2026-11-03T03:45:11.194287+00:00",
-      "run_date": "2026-11-03"
-    },
-    "db267faa259085753da3": {
-      "url": "https://www.infoq.cn/article/E3wARaqEN7UZx8wM9TNg?utm_source=rss&utm_medium=article",
-      "title": "Cilium 1.20 扩展了 Gateway API 并为 Kubernetes 开放了 eBPF 数据路径",
-      "seen_at": "2026-11-03T03:45:11.194287+00:00",
-      "run_date": "2026-11-03"
-    },
-    "f9884338a5be57931af0": {
-      "url": "https://www.infoq.cn/article/pWwkDpoFHIsfw9aCRkij?utm_source=rss&utm_medium=article",
-      "title": "66 岁 Yann LeCun 发新论文挑战 Scaling Law：1.09 亿参数胜过 720 亿，模型越大不一定越懂世界",
-      "seen_at": "2026-11-03T03:45:11.194287+00:00",
-      "run_date": "2026-11-03"
-    },
     "87b8365cced39835c26c": {
       "url": "https://www.infoq.cn/article/YwAayF1ylWb7oN4P0lyC?utm_source=rss&utm_medium=article",
       "title": "构建面向 Agentic 推理的下一代 LLM 推理引擎",
@@ -1307,7 +1253,67 @@
       "title": "Motubrain 2.0 全家桶开源：模型、真机数据外，生数科技连训练经验都公开了",
       "seen_at": "2026-12-02T17:54:49.723375+00:00",
       "run_date": "2026-12-03"
+    },
+    "a627d1d30154d9266d87": {
+      "url": "https://www.infoq.cn/article/h6bhTudo7gSSKDCXsqzA?utm_source=rss&utm_medium=article",
+      "title": "多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进",
+      "seen_at": "2026-12-03T21:53:09.075788+00:00",
+      "run_date": "2026-12-04"
+    },
+    "13f33a4f39f4019f799e": {
+      "url": "https://aws.amazon.com/cn/blogs/china/amazon-bedrock-agentcore-runtime-based-on-dns/",
+      "title": "Amazon Bedrock AgentCore Runtime 算力滥用防护：基于 DNS 与用量日志的实时检测和自动隔离",
+      "seen_at": "2026-12-03T21:53:09.075788+00:00",
+      "run_date": "2026-12-04"
+    },
+    "5fa0b6387312deacfe60": {
+      "url": "https://developer.nvidia.cn/blog/cape-gpu-scheduling-from-exclusive-reservation-to-on-demand-allocation/",
+      "title": "从全程占用到按需分配：CAPE 的 GPU 调度设计",
+      "seen_at": "2026-12-03T21:53:09.075788+00:00",
+      "run_date": "2026-12-04"
+    },
+    "bdb3d27345ca2c2d5223": {
+      "url": "https://www.infoq.cn/article/EzVZrSvX1WkIVR2FTIML?utm_source=rss&utm_medium=article",
+      "title": "Meta TLX：一款支持高级硬件功能的原生 GPU 编译器扩展",
+      "seen_at": "2026-12-03T21:53:09.075788+00:00",
+      "run_date": "2026-12-04"
+    },
+    "e16a34bb102cf838e94b": {
+      "url": "https://www.infoq.cn/article/7KBTOH5BoUymFbTDxA0a?utm_source=rss&utm_medium=article",
+      "title": "谷歌向 CNCF 捐赠 Agent Substrate 与 gVisor，为大规模 AI 智能体提供安全保障",
+      "seen_at": "2026-12-03T21:53:09.075788+00:00",
+      "run_date": "2026-12-04"
+    },
+    "2ed517a7812b1a47fa05": {
+      "url": "https://aws.amazon.com/cn/blogs/china/deploy-strands-decider-processing-agent/",
+      "title": "在中国区部署 Strands Decider：用置信度分流处理 Agent 判断题",
+      "seen_at": "2026-12-03T21:53:09.075788+00:00",
+      "run_date": "2026-12-04"
+    },
+    "7c7a5acc9c772b5be025": {
+      "url": "https://www.infoq.cn/article/YBiVbbKDeakkZug3Fyts?utm_source=rss&utm_medium=article",
+      "title": "框架的灵活性：利用受控工具编排构建 MCP 服务器",
+      "seen_at": "2026-12-03T21:53:09.075788+00:00",
+      "run_date": "2026-12-04"
+    },
+    "f553dd25385c97b510f7": {
+      "url": "https://www.qbitai.com/2026/12/514860.html",
+      "title": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
+      "seen_at": "2026-12-03T21:53:09.075788+00:00",
+      "run_date": "2026-12-04"
+    },
+    "b3dbd91d9eabe0e2da4e": {
+      "url": "https://blogs.nvidia.cn/blog/jensen-huang-agent-safety-panel-gtc-dc/",
+      "title": "黄仁勋在 GTC 华盛顿特区上加入智能体安全小组讨论",
+      "seen_at": "2026-12-03T21:53:09.075788+00:00",
+      "run_date": "2026-12-04"
+    },
+    "c1f34b177ae2663daa7e": {
+      "url": "https://www.qbitai.com/2026/12/514561.html",
+      "title": "超40亿融资创纪录！OceanBase要破企业AI最难的「数据关」",
+      "seen_at": "2026-12-03T21:53:09.075788+00:00",
+      "run_date": "2026-12-04"
     }
   },
-  "updated_at": "2026-12-02T17:54:49.723375+00:00"
+  "updated_at": "2026-12-03T21:53:09.075788+00:00"
 }
