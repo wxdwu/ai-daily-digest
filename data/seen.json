@@ -1,65 +1,5 @@
 {
   "items": {
-    "87b8365cced39835c26c": {
-      "url": "https://www.infoq.cn/article/YwAayF1ylWb7oN4P0lyC?utm_source=rss&utm_medium=article",
-      "title": "构建面向 Agentic 推理的下一代 LLM 推理引擎",
-      "seen_at": "2026-11-04T02:47:08.280470+00:00",
-      "run_date": "2026-11-04"
-    },
-    "e485afe99e5ecbe00dd9": {
-      "url": "https://aws.amazon.com/cn/blogs/china/multimodal-rag-build-analytics-system/",
-      "title": "在长视频里“大海捞针”，用多模态 RAG 构建无人机炸机分析系统",
-      "seen_at": "2026-11-04T02:47:08.280470+00:00",
-      "run_date": "2026-11-04"
-    },
-    "8a1ffe18e07fb91f44cb": {
-      "url": "https://aws.amazon.com/cn/blogs/china/amazon-eks-share-gpu-time-slicing-nvidia-dra-hami-validation/",
-      "title": "在 Amazon EKS 上共享 GPU：Time-Slicing、NVIDIA DRA 与 HAMi 的功能验证和选型建议",
-      "seen_at": "2026-11-04T02:47:08.280470+00:00",
-      "run_date": "2026-11-04"
-    },
-    "5aa61145b67c53ea0c23": {
-      "url": "https://aws.amazon.com/cn/blogs/china/amazon-quick-mcp-amazon-bedrock-agentcore-security/",
-      "title": "用 Amazon Quick MCP 连接器与 Amazon Bedrock AgentCore 安全接入企业应用",
-      "seen_at": "2026-11-04T02:47:08.280470+00:00",
-      "run_date": "2026-11-04"
-    },
-    "7fcda4e83c9896f945b2": {
-      "url": "https://www.infoq.cn/article/IMWM7ZXDi99sMiUVZBIF?utm_source=rss&utm_medium=article",
-      "title": "Anthropic团队零Rust经验起步，靠Claude完成核心API跨语言重构：CPU省40%，延迟降20%",
-      "seen_at": "2026-11-04T02:47:08.280470+00:00",
-      "run_date": "2026-11-04"
-    },
-    "20b8f58f04bad5a24049": {
-      "url": "https://www.infoq.cn/article/xaWSKT3MlZjbuJw16Vem?utm_source=rss&utm_medium=article",
-      "title": "“别再像 2024 年那样用 Claude 了！”Claude Cowork 工程负责人：有些 Skill 删掉反而更好",
-      "seen_at": "2026-11-04T02:47:08.280470+00:00",
-      "run_date": "2026-11-04"
-    },
-    "e0a38a8f9b71a153fa0d": {
-      "url": "https://www.infoq.cn/article/JmVl0yY2RYIBNpuD0xuu?utm_source=rss&utm_medium=article",
-      "title": "谷歌宁愿少卖云算力，也要先把算力留给 Gemini：皮查伊罕见长访谈，披露 AI 自我改进与算力争夺内幕",
-      "seen_at": "2026-11-04T02:47:08.280470+00:00",
-      "run_date": "2026-11-04"
-    },
-    "7f45ae61f4fa419aea19": {
-      "url": "https://www.infoq.cn/article/tIt75FRqU2hwy4eWrOIu?utm_source=rss&utm_medium=article",
-      "title": "AI教AI开车！百度首次披露Apollo World世界模型，让无人驾驶突破“不可能三角”",
-      "seen_at": "2026-11-04T02:47:08.280470+00:00",
-      "run_date": "2026-11-04"
-    },
-    "3113843ca9c6cd1f5e9a": {
-      "url": "https://www.infoq.cn/article/zZutPTX8bsr6NWQYNC3A?utm_source=rss&utm_medium=article",
-      "title": "从模型调用到任务交付：MaaS 如何走进 Agent 生产",
-      "seen_at": "2026-11-04T02:47:08.280470+00:00",
-      "run_date": "2026-11-04"
-    },
-    "20c7dd19dacfe1be0283": {
-      "url": "https://www.qbitai.com/2026/11/507448.html",
-      "title": "模型谁都买得到，拉开差距的是AI生产力系统",
-      "seen_at": "2026-11-04T02:47:08.280470+00:00",
-      "run_date": "2026-11-04"
-    },
     "2b59f4728493bd0b5f58": {
       "url": "https://www.infoq.cn/article/bFKTeyCOlydWMYi91H4q?utm_source=rss&utm_medium=article",
       "title": "大模型会击穿具身智能吗？稚晖君带领团队深刻复盘并解答",
@@ -1257,19 +1197,19 @@
     "a627d1d30154d9266d87": {
       "url": "https://www.infoq.cn/article/h6bhTudo7gSSKDCXsqzA?utm_source=rss&utm_medium=article",
       "title": "多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进",
-      "seen_at": "2026-12-03T21:53:09.075788+00:00",
+      "seen_at": "2026-12-04T11:19:59.133516+00:00",
       "run_date": "2026-12-04"
     },
     "13f33a4f39f4019f799e": {
       "url": "https://aws.amazon.com/cn/blogs/china/amazon-bedrock-agentcore-runtime-based-on-dns/",
       "title": "Amazon Bedrock AgentCore Runtime 算力滥用防护：基于 DNS 与用量日志的实时检测和自动隔离",
-      "seen_at": "2026-12-03T21:53:09.075788+00:00",
+      "seen_at": "2026-12-04T11:19:59.133516+00:00",
       "run_date": "2026-12-04"
     },
     "5fa0b6387312deacfe60": {
       "url": "https://developer.nvidia.cn/blog/cape-gpu-scheduling-from-exclusive-reservation-to-on-demand-allocation/",
       "title": "从全程占用到按需分配：CAPE 的 GPU 调度设计",
-      "seen_at": "2026-12-03T21:53:09.075788+00:00",
+      "seen_at": "2026-12-04T11:19:59.133516+00:00",
       "run_date": "2026-12-04"
     },
     "bdb3d27345ca2c2d5223": {
@@ -1293,7 +1233,7 @@
     "7c7a5acc9c772b5be025": {
       "url": "https://www.infoq.cn/article/YBiVbbKDeakkZug3Fyts?utm_source=rss&utm_medium=article",
       "title": "框架的灵活性：利用受控工具编排构建 MCP 服务器",
-      "seen_at": "2026-12-03T21:53:09.075788+00:00",
+      "seen_at": "2026-12-04T11:19:59.133516+00:00",
       "run_date": "2026-12-04"
     },
     "f553dd25385c97b510f7": {
@@ -1313,7 +1253,43 @@
       "title": "超40亿融资创纪录！OceanBase要破企业AI最难的「数据关」",
       "seen_at": "2026-12-03T21:53:09.075788+00:00",
       "run_date": "2026-12-04"
+    },
+    "8ed562647fe61543ca49": {
+      "url": "https://www.infoq.cn/article/keBc1W1jA3yC3lf48Zt2?utm_source=rss&utm_medium=article",
+      "title": "AWS Lambda 提供 GPU 推理，支持 48 个并发调用，共享同一个 GPU 模型",
+      "seen_at": "2026-12-04T11:19:59.133516+00:00",
+      "run_date": "2026-12-04"
+    },
+    "55f139cc5f07da237f81": {
+      "url": "https://www.infoq.cn/article/OequZ00OwqBQwNlcaJgz?utm_source=rss&utm_medium=article",
+      "title": "Claude Code 被曝其“不再询问”功能会泄露密钥",
+      "seen_at": "2026-12-04T11:19:59.133516+00:00",
+      "run_date": "2026-12-04"
+    },
+    "cf57d80bf47635ef3e32": {
+      "url": "https://www.infoq.cn/article/rgfVjeeVZC3SWmwoZyF3?utm_source=rss&utm_medium=article",
+      "title": "谷歌发布 Agent Compute Engine，用于安全运行 AI 智能体",
+      "seen_at": "2026-12-04T11:19:59.133516+00:00",
+      "run_date": "2026-12-04"
+    },
+    "277755ae2d59fb802a6f": {
+      "url": "https://www.infoq.cn/article/k3hGq2X5wUd0hSqpXJIR?utm_source=rss&utm_medium=article",
+      "title": "StartLux-Decision 背后的后训练工程：RSI 实践｜AICon北京",
+      "seen_at": "2026-12-04T11:19:59.133516+00:00",
+      "run_date": "2026-12-04"
+    },
+    "79a718f9b74a84fa241d": {
+      "url": "https://www.qbitai.com/2026/12/515018.html",
+      "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
+      "seen_at": "2026-12-04T11:19:59.133516+00:00",
+      "run_date": "2026-12-04"
+    },
+    "965e4c3be6ac43245462": {
+      "url": "https://www.qbitai.com/2026/12/514932.html",
+      "title": "开源中国D轮融资完成 穿越周期筑牢开发者底座",
+      "seen_at": "2026-12-04T11:19:59.133516+00:00",
+      "run_date": "2026-12-04"
     }
   },
-  "updated_at": "2026-12-03T21:53:09.075788+00:00"
+  "updated_at": "2026-12-04T11:19:59.133516+00:00"
 }
