@@ -1,65 +1,5 @@
 {
   "items": {
-    "2b59f4728493bd0b5f58": {
-      "url": "https://www.infoq.cn/article/bFKTeyCOlydWMYi91H4q?utm_source=rss&utm_medium=article",
-      "title": "大模型会击穿具身智能吗？稚晖君带领团队深刻复盘并解答",
-      "seen_at": "2026-11-05T02:55:48.347611+00:00",
-      "run_date": "2026-11-05"
-    },
-    "cac6fd3142da88b63f5d": {
-      "url": "https://www.qbitai.com/2026/11/507586.html",
-      "title": "不靠堆砌数据，让机器人看懂真实物理世界 | 招商局狮子山实验室发布「驭物™ Lion-ER-35B-A3B」具身推理模型",
-      "seen_at": "2026-11-05T02:55:48.347611+00:00",
-      "run_date": "2026-11-05"
-    },
-    "258895698edcbd288dad": {
-      "url": "https://www.infoq.cn/article/OiyNEtFwV05opvsLTcvK?utm_source=rss&utm_medium=article",
-      "title": "Linux内核也能造了？Codex 11天写出13.9万行新内核，Rocky Linux 10跑起来了",
-      "seen_at": "2026-11-05T02:55:48.347611+00:00",
-      "run_date": "2026-11-05"
-    },
-    "a0d6df19b2f122211fb6": {
-      "url": "https://www.qbitai.com/2026/11/507707.html",
-      "title": "GPT-Image-2.6全量上线！直出GIF和SVG，6.2 Astra也现身了",
-      "seen_at": "2026-11-05T02:55:48.347611+00:00",
-      "run_date": "2026-11-05"
-    },
-    "c3c9d57144b5bf1b7342": {
-      "url": "https://www.qbitai.com/2026/11/507675.html",
-      "title": "从3D生成到世界模型，这家AI公司想和年轻人一起定义问题",
-      "seen_at": "2026-11-05T02:55:48.347611+00:00",
-      "run_date": "2026-11-05"
-    },
-    "ed1bfa4ae73614c622b4": {
-      "url": "https://www.qbitai.com/2026/11/507647.html",
-      "title": "百度无人车搞出“黑客帝国”！世界模型实时推演全局，跑一天抵三年",
-      "seen_at": "2026-11-05T02:55:48.347611+00:00",
-      "run_date": "2026-11-05"
-    },
-    "04dfd20cf13d7b12be7f": {
-      "url": "https://www.infoq.cn/article/C1C1DThg8z1Dy0rZAmLB?utm_source=rss&utm_medium=article",
-      "title": "同一个模型从 30 分到 95 分：拉开差距的不是模型，是Harness",
-      "seen_at": "2026-11-05T02:55:48.347611+00:00",
-      "run_date": "2026-11-05"
-    },
-    "7c2129d03cb9111ec34c": {
-      "url": "https://www.infoq.cn/article/UtKS9EofSoyd2P7Otx7e?utm_source=rss&utm_medium=article",
-      "title": "谷歌 Data Agent Kit 正式发布：安全防护分为 Skill 与 IAM",
-      "seen_at": "2026-11-05T02:55:48.347611+00:00",
-      "run_date": "2026-11-05"
-    },
-    "97403da194704db0153c": {
-      "url": "https://www.infoq.cn/article/hdmi6FdjpYSEvuMhPOAa?utm_source=rss&utm_medium=article",
-      "title": "Anthropic 为重要开源项目新增可选安全扫描服务",
-      "seen_at": "2026-11-05T02:55:48.347611+00:00",
-      "run_date": "2026-11-05"
-    },
-    "997c24269509e4027c10": {
-      "url": "https://www.qbitai.com/2026/11/507533.html",
-      "title": "让Agent首次拥有“视听双流记忆”：openJiuwen Agent-Memory看懂长视频，关键事件一个不落",
-      "seen_at": "2026-11-05T02:55:48.347611+00:00",
-      "run_date": "2026-11-05"
-    },
     "8b598ed50e11f3cf7d8c": {
       "url": "https://www.infoq.cn/article/hHzARIJTeqoqYpjNKEuq?utm_source=rss&utm_medium=article",
       "title": "谷歌发布 ML Drift：为各类 GPU 加速端侧 AI 推理",
@@ -1289,7 +1229,31 @@
       "title": "开源中国D轮融资完成 穿越周期筑牢开发者底座",
       "seen_at": "2026-12-04T11:19:59.133516+00:00",
       "run_date": "2026-12-04"
+    },
+    "0785d27a59a8dcc1644c": {
+      "url": "https://www.infoq.cn/article/Quvj2kgAkqTjD2ysWeAm?utm_source=rss&utm_medium=article",
+      "title": "数据治理、AI Agent、系统安全如何协同演进？观测未来大会给出新答案",
+      "seen_at": "2026-12-05T03:55:24.185679+00:00",
+      "run_date": "2026-12-05"
+    },
+    "546fbca96f471dff8e20": {
+      "url": "https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr?utm_source=rss&utm_medium=article",
+      "title": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
+      "seen_at": "2026-12-05T03:55:24.185679+00:00",
+      "run_date": "2026-12-05"
+    },
+    "5545c379cc2bb71ed800": {
+      "url": "https://www.infoq.cn/article/W0QrZuHl44D7W774UWLw?utm_source=rss&utm_medium=article",
+      "title": "超越OpenRouter，百度盯上AI模型交易：不只比价格，还要给供应商算信用账",
+      "seen_at": "2026-12-05T03:55:24.185679+00:00",
+      "run_date": "2026-12-05"
+    },
+    "fadd0d92638b86179284": {
+      "url": "https://www.qbitai.com/2026/12/514914.html",
+      "title": "登顶Robocurve具身模型实测榜，来自破壳机器人的Poke-Aurora",
+      "seen_at": "2026-12-05T03:55:24.185679+00:00",
+      "run_date": "2026-12-05"
     }
   },
-  "updated_at": "2026-12-04T11:19:59.133516+00:00"
+  "updated_at": "2026-12-05T03:55:24.185679+00:00"
 }
