@@ -1,59 +1,5 @@
 {
   "items": {
-    "8b598ed50e11f3cf7d8c": {
-      "url": "https://www.infoq.cn/article/hHzARIJTeqoqYpjNKEuq?utm_source=rss&utm_medium=article",
-      "title": "谷歌发布 ML Drift：为各类 GPU 加速端侧 AI 推理",
-      "seen_at": "2026-11-06T02:55:38.852243+00:00",
-      "run_date": "2026-11-06"
-    },
-    "815ebd2a9c1849a0a469": {
-      "url": "https://www.infoq.cn/article/cDERcarozbrsCBNs5sWM?utm_source=rss&utm_medium=article",
-      "title": "Claude Code 产品负责人Cut Wu 官宣加入 OpenAI",
-      "seen_at": "2026-11-06T02:55:38.852243+00:00",
-      "run_date": "2026-11-06"
-    },
-    "0c4f571f9019748bfd3f": {
-      "url": "https://www.qbitai.com/2026/11/507696.html",
-      "title": "基于本体+知识+Harness+Datat Agent的智能体完整落地链路！",
-      "seen_at": "2026-11-06T02:55:38.852243+00:00",
-      "run_date": "2026-11-06"
-    },
-    "aafb2d60bd77b4bc6ebb": {
-      "url": "https://www.infoq.cn/article/80iUxvCNB59aOgyXB7LN?utm_source=rss&utm_medium=article",
-      "title": "MCP C# SDK 2.0 默认启用 HTTP 无状态模式，新增多轮请求能力",
-      "seen_at": "2026-11-06T02:55:38.852243+00:00",
-      "run_date": "2026-11-06"
-    },
-    "fc453c94ed054b2d574e": {
-      "url": "https://www.infoq.cn/article/u4fAoAH5vZPCV4TVqAcO?utm_source=rss&utm_medium=article",
-      "title": "谷歌用 Gemini 4 Argon 一夜优化 ADK 代码库的 20 万行代码",
-      "seen_at": "2026-11-06T02:55:38.852243+00:00",
-      "run_date": "2026-11-06"
-    },
-    "8f8ef3d357b7d632b5b0": {
-      "url": "https://www.qbitai.com/2026/11/507782.html",
-      "title": "MIT神作被锤：Astra爆改Qwen权重？就吹吧！",
-      "seen_at": "2026-11-06T02:55:38.852243+00:00",
-      "run_date": "2026-11-06"
-    },
-    "13e65af07b680ce7386e": {
-      "url": "https://www.infoq.cn/article/UMlHzxNiS9tFfG9KadYs?utm_source=rss&utm_medium=article",
-      "title": "模型之外，腾讯还在补什么？",
-      "seen_at": "2026-11-06T02:55:38.852243+00:00",
-      "run_date": "2026-11-06"
-    },
-    "c478a158860f787c5b09": {
-      "url": "https://www.infoq.cn/article/C61Q16LQIDq45l0iCCzV?utm_source=rss&utm_medium=article",
-      "title": "混元 Hy4 实测：腾讯的产品基因，模型继承了几分？",
-      "seen_at": "2026-11-06T02:55:38.852243+00:00",
-      "run_date": "2026-11-06"
-    },
-    "98f61e3158880332e496": {
-      "url": "https://www.qbitai.com/2026/11/507787.html",
-      "title": "百度开源文心5.5 Flash Base，多基准测试刷新同尺寸模型 SOTA",
-      "seen_at": "2026-11-06T02:55:38.852243+00:00",
-      "run_date": "2026-11-06"
-    },
     "1bb0499fff46069c4218": {
       "url": "https://developer.nvidia.cn/blog/configure-certify-and-operate-kubernetes-gpu-clusters-with-nvidia-dsx-os/",
       "title": "使用 NVIDIA DSX OS 配置、认证和运行 Kubernetes GPU 集群",
@@ -1253,7 +1199,55 @@
       "title": "登顶Robocurve具身模型实测榜，来自破壳机器人的Poke-Aurora",
       "seen_at": "2026-12-05T03:55:24.185679+00:00",
       "run_date": "2026-12-05"
+    },
+    "5f34699e9962e61821ff": {
+      "url": "https://www.infoq.cn/article/HUdVL13figaTiIIyb0Nh?utm_source=rss&utm_medium=article",
+      "title": "Claude Code 新增实验性代码模式：使用 JavaScript 编排工具调用",
+      "seen_at": "2026-12-06T03:34:59.180110+00:00",
+      "run_date": "2026-12-06"
+    },
+    "d4c6a7a58407a0cf19b5": {
+      "url": "https://www.qbitai.com/2026/12/515539.html",
+      "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+      "seen_at": "2026-12-06T03:34:59.180110+00:00",
+      "run_date": "2026-12-06"
+    },
+    "31ef681f22453b70241a": {
+      "url": "https://www.infoq.cn/article/HJAvAfamzoHPhfUBc0sN?utm_source=rss&utm_medium=article",
+      "title": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
+      "seen_at": "2026-12-06T03:34:59.180110+00:00",
+      "run_date": "2026-12-06"
+    },
+    "4482aa512379b6d1023a": {
+      "url": "https://www.qbitai.com/2026/12/515097.html",
+      "title": "屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了",
+      "seen_at": "2026-12-06T03:34:59.180110+00:00",
+      "run_date": "2026-12-06"
+    },
+    "ca56addc5afe6b1a77a1": {
+      "url": "https://www.infoq.cn/article/voNoklSOkqSvGuFmYDQq?utm_source=rss&utm_medium=article",
+      "title": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
+      "seen_at": "2026-12-06T03:34:59.180110+00:00",
+      "run_date": "2026-12-06"
+    },
+    "2fb7623006af83df30d8": {
+      "url": "https://www.qbitai.com/2026/12/515552.html",
+      "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+      "seen_at": "2026-12-06T03:34:59.180110+00:00",
+      "run_date": "2026-12-06"
+    },
+    "7affe8636d6dcf6879ad": {
+      "url": "https://www.infoq.cn/article/KbBK5m4pi2umEDcbMzOm?utm_source=rss&utm_medium=article",
+      "title": "电商广告模型的生成式演进与后训练实践｜AICon北京",
+      "seen_at": "2026-12-06T03:34:59.180110+00:00",
+      "run_date": "2026-12-06"
+    },
+    "dfadfe7455046ea21d2c": {
+      "url": "https://www.qbitai.com/2026/12/515458.html",
+      "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
+      "seen_at": "2026-12-06T03:34:59.180110+00:00",
+      "run_date": "2026-12-06"
     }
   },
-  "updated_at": "2026-12-05T03:55:24.185679+00:00"
+  "updated_at": "2026-12-06T03:34:59.180110+00:00"
 }
