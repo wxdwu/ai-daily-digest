@@ -1,53 +1,5 @@
 {
   "items": {
-    "1bb0499fff46069c4218": {
-      "url": "https://developer.nvidia.cn/blog/configure-certify-and-operate-kubernetes-gpu-clusters-with-nvidia-dsx-os/",
-      "title": "使用 NVIDIA DSX OS 配置、认证和运行 Kubernetes GPU 集群",
-      "seen_at": "2026-11-07T02:25:34.509993+00:00",
-      "run_date": "2026-11-07"
-    },
-    "02531069ce4caf345c8b": {
-      "url": "https://www.qbitai.com/2026/11/507967.html",
-      "title": "腾讯 Hy4 调用激增已十倍扩容，Agent 能力开源模型第一",
-      "seen_at": "2026-11-07T02:25:34.509993+00:00",
-      "run_date": "2026-11-07"
-    },
-    "93c006a233f6584fd5d5": {
-      "url": "https://www.infoq.cn/article/upfROwtEl8R75H24D13J?utm_source=rss&utm_medium=article",
-      "title": "DigitalOcean 推出学习与数据服务，帮助 AI 智能体进行自我迭代",
-      "seen_at": "2026-11-07T02:25:34.509993+00:00",
-      "run_date": "2026-11-07"
-    },
-    "753b42fae13b8d871857": {
-      "url": "https://www.infoq.cn/article/B7tsA5tjD08k2gd0OtXd?utm_source=rss&utm_medium=article",
-      "title": "智能体 Harness 的演进：从链、图到代码化",
-      "seen_at": "2026-11-07T02:25:34.509993+00:00",
-      "run_date": "2026-11-07"
-    },
-    "bc3f089d71bd0da8336b": {
-      "url": "https://www.infoq.cn/article/QGaIWSgd9uwx2WGw0yFv?utm_source=rss&utm_medium=article",
-      "title": "当 Coding Agent 走进研发团队：我们打造并开源了自进化研发平台 LoopForge",
-      "seen_at": "2026-11-07T02:25:34.509993+00:00",
-      "run_date": "2026-11-07"
-    },
-    "ad77dcd273cd5cec39f3": {
-      "url": "https://www.qbitai.com/2026/11/508155.html",
-      "title": "DeepSeek带火稀疏计算，国产芯片公司加速突围：这家公司又融近10亿",
-      "seen_at": "2026-11-07T02:25:34.509993+00:00",
-      "run_date": "2026-11-07"
-    },
-    "84461fa986f12e165c8e": {
-      "url": "https://www.qbitai.com/2026/11/507834.html",
-      "title": "三条AI技术路线终将合流？智象创始人梅涛提出智能体化的世界模型",
-      "seen_at": "2026-11-07T02:25:34.509993+00:00",
-      "run_date": "2026-11-07"
-    },
-    "71f9e62dd8c79eccefa3": {
-      "url": "https://www.infoq.cn/article/azhgYaRTIjsSSVfA8AaU?utm_source=rss&utm_medium=article",
-      "title": "从混元研发体系重构到 MaaS 推理优化，模型能力如何走向真实业务？",
-      "seen_at": "2026-11-07T02:25:34.509993+00:00",
-      "run_date": "2026-11-07"
-    },
     "3e5e6d935300a7b7db86": {
       "url": "https://www.infoq.cn/article/K1bCIbHxeu3wLIjdusgr?utm_source=rss&utm_medium=article",
       "title": "CyberwIIOS：如何驾驭大模型在 OT 侧跨越“幻觉”与“失控”｜AICon北京",
@@ -1247,7 +1199,37 @@
       "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
       "seen_at": "2026-12-06T03:34:59.180110+00:00",
       "run_date": "2026-12-06"
+    },
+    "882ecf161228cd54a24d": {
+      "url": "https://www.infoq.cn/article/P3Ua2QtTMwhiszcaGAva?utm_source=rss&utm_medium=article",
+      "title": "大模型后训练：AReno 训推一体架构设计｜AICon北京",
+      "seen_at": "2026-12-07T03:51:17.346480+00:00",
+      "run_date": "2026-12-07"
+    },
+    "2fe8c9350cfc4210f604": {
+      "url": "https://aws.amazon.com/cn/blogs/china/agent-understand-aws-context-practice/",
+      "title": "让 Agent 读懂业务、答对问题：AWS Context 原理与实践",
+      "seen_at": "2026-12-07T03:51:17.346480+00:00",
+      "run_date": "2026-12-07"
+    },
+    "c6d6c1c8d01e9e132d0b": {
+      "url": "https://www.infoq.cn/article/XmvfSmNkTp214EKmZA4g?utm_source=rss&utm_medium=article",
+      "title": "Vercel 推出实验性看板，实现人类与代码智能体协同任务调度",
+      "seen_at": "2026-12-07T03:51:17.346480+00:00",
+      "run_date": "2026-12-07"
+    },
+    "2eb5eda323323f27085d": {
+      "url": "https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD?utm_source=rss&utm_medium=article",
+      "title": "DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人",
+      "seen_at": "2026-12-07T03:51:17.346480+00:00",
+      "run_date": "2026-12-07"
+    },
+    "3e652201df89f05c9bfa": {
+      "url": "https://www.qbitai.com/2026/12/515393.html",
+      "title": "Claude之父：黄仁勋是个贪婪的人",
+      "seen_at": "2026-12-07T03:51:17.346480+00:00",
+      "run_date": "2026-12-07"
     }
   },
-  "updated_at": "2026-12-06T03:34:59.180110+00:00"
+  "updated_at": "2026-12-07T03:51:17.346480+00:00"
 }
