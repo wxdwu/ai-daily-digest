@@ -1,12 +1,8 @@
-AI Infra 与 AI 最新动态 成为今日焦点
+AI Agent 与 AI Infra 成为今日焦点
 
-1. [当算力狂奔，谁来调度数据中心的”算电热冷”](https://www.qbitai.com/2026/12/515936.html)
-2. [1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank](https://www.qbitai.com/2026/12/515891.html)
-3. [从真实 Agent 负载到超节点推理：M890 优化与 ASpeed 集群协同｜AICon北京](https://www.infoq.cn/article/DMgUaQlAwmMqi3F2mBsp?utm_source=rss&utm_medium=article)
-4. [2 万张国产 GPU 交进同一个集群，摩尔线程刷新单体交付纪录](https://www.infoq.cn/article/OXk09PQ9asoIvv8BVrGB?utm_source=rss&utm_medium=article)
-5. [KV Cache成本狂降99.4%！MiniMax源神启动](https://www.qbitai.com/2026/12/515883.html)
-6. [OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座](https://www.qbitai.com/2026/12/515914.html)
-7. [瞄准智能体算力底座：Arm AGI CPU 与 OpenCloudOS 9 完成兼容认证](https://www.infoq.cn/article/4zlJkqCU4hYoyeEkPNZE?utm_source=rss&utm_medium=article)
-8. [GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了](https://www.qbitai.com/2026/12/515954.html)
-9. [比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局](https://www.qbitai.com/2026/12/515904.html)
-10. [传统密码算法受 AI 冲击，蚂蚁数科开源高安全零知识证明虚拟机](https://www.infoq.cn/article/SEhzbqQTrFFr9wiW5OIu?utm_source=rss&utm_medium=article)
+1. [出海实践：基于 Amazon Bedrock Guardrails 构建全球化客服 AI Agent 内容安全防护](https://aws.amazon.com/cn/blogs/china/practice-based-on-amazon-bedrock-guardrails-build/)
+2. [【技术开放麦】202 种方言、99 种语言，讯飞语音大模型到底有多能听](https://www.infoq.cn/article/dAKBfMI3NSLxcRyimKrp?utm_source=rss&utm_medium=article)
+3. [700万行引擎用AI几周重写5遍、性能暴涨900倍：智能体只改进1%，游戏的灵魂依然靠手写](https://www.infoq.cn/article/SmCqbOdFjDCoRGBVKeFJ?utm_source=rss&utm_medium=article)
+4. [谷歌 Gemini 4 Neon缓存搬上SSD：免费存储12小时，命中直接打0.5折](https://www.infoq.cn/article/II7PNvZrUrONEogUFpfM?utm_source=rss&utm_medium=article)
+5. [芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件](https://www.qbitai.com/2026/12/515980.html)
+6. [千问创作上线HappyWan，首次生成限时免费](https://www.qbitai.com/2026/12/516091.html)

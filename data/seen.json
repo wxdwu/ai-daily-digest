@@ -1,35 +1,5 @@
 {
   "items": {
-    "2cbc57a1e8179fc68300": {
-      "url": "https://www.infoq.cn/article/Qs0pJ5M43c56hdozHiR0?utm_source=rss&utm_medium=article",
-      "title": "顶尖 AI 实验室正在成为“人才黑洞”！Claude Code 团队工程师离职后首次受访",
-      "seen_at": "2026-11-09T02:09:25.053970+00:00",
-      "run_date": "2026-11-09"
-    },
-    "ebb6ab02eb8d0f416cec": {
-      "url": "https://www.infoq.cn/article/gOcDmZM2MPAQhWtNb6IJ?utm_source=rss&utm_medium=article",
-      "title": "自动路由真能省钱吗？便宜模型出错后，人类修一小时可能更贵",
-      "seen_at": "2026-11-09T02:09:25.053970+00:00",
-      "run_date": "2026-11-09"
-    },
-    "93e60dd3ca2cb4e407f4": {
-      "url": "https://www.qbitai.com/2026/11/508466.html",
-      "title": "资本正在撤离“世界模型”",
-      "seen_at": "2026-11-09T02:09:25.053970+00:00",
-      "run_date": "2026-11-09"
-    },
-    "c327417137ed067cd98d": {
-      "url": "https://www.qbitai.com/2026/11/508449.html",
-      "title": "GitHub不堪重负！OpenAI收购替代品，A社原地自研，马斯克也要搞",
-      "seen_at": "2026-11-09T02:09:25.053970+00:00",
-      "run_date": "2026-11-09"
-    },
-    "15c5e0ba50c4fba95e0f": {
-      "url": "https://www.qbitai.com/2026/11/508236.html",
-      "title": "浙大00后博士生再交卷！把十几种物理要素装进一个世界模型｜华为昇腾原生",
-      "seen_at": "2026-11-09T02:09:25.053970+00:00",
-      "run_date": "2026-11-09"
-    },
     "b6568d97cd24c65d3f2a": {
       "url": "https://www.qbitai.com/2026/11/507843.html",
       "title": "腾讯混元跻身最强开源模型！一手实测Hy4：搭配WorkBuddy，多模态Agent交付力拉满",
@@ -1259,7 +1229,43 @@
       "title": "传统密码算法受 AI 冲击，蚂蚁数科开源高安全零知识证明虚拟机",
       "seen_at": "2026-12-08T07:55:43.020670+00:00",
       "run_date": "2026-12-08"
+    },
+    "64e41ba655a1a5220dda": {
+      "url": "https://aws.amazon.com/cn/blogs/china/practice-based-on-amazon-bedrock-guardrails-build/",
+      "title": "出海实践：基于 Amazon Bedrock Guardrails 构建全球化客服 AI Agent 内容安全防护",
+      "seen_at": "2026-12-09T07:15:31.375491+00:00",
+      "run_date": "2026-12-09"
+    },
+    "22b478eaee9ff62a9aa7": {
+      "url": "https://www.infoq.cn/article/dAKBfMI3NSLxcRyimKrp?utm_source=rss&utm_medium=article",
+      "title": "【技术开放麦】202 种方言、99 种语言，讯飞语音大模型到底有多能听？",
+      "seen_at": "2026-12-09T07:15:31.375491+00:00",
+      "run_date": "2026-12-09"
+    },
+    "25f9f2f674af9e3681d1": {
+      "url": "https://www.infoq.cn/article/SmCqbOdFjDCoRGBVKeFJ?utm_source=rss&utm_medium=article",
+      "title": "700万行引擎用AI几周重写5遍、性能暴涨900倍：智能体只改进1%，游戏的灵魂依然靠手写",
+      "seen_at": "2026-12-09T07:15:31.375491+00:00",
+      "run_date": "2026-12-09"
+    },
+    "a8bcc5f9cd651bf64f74": {
+      "url": "https://www.infoq.cn/article/II7PNvZrUrONEogUFpfM?utm_source=rss&utm_medium=article",
+      "title": "谷歌 Gemini 4 Neon缓存搬上SSD：免费存储12小时，命中直接打0.5折",
+      "seen_at": "2026-12-09T07:15:31.375491+00:00",
+      "run_date": "2026-12-09"
+    },
+    "90424f7396955f0f6fe9": {
+      "url": "https://www.qbitai.com/2026/12/515980.html",
+      "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
+      "seen_at": "2026-12-09T07:15:31.375491+00:00",
+      "run_date": "2026-12-09"
+    },
+    "098b507d3fb9819473b6": {
+      "url": "https://www.qbitai.com/2026/12/516091.html",
+      "title": "千问创作上线HappyWan，首次生成限时免费",
+      "seen_at": "2026-12-09T07:15:31.375491+00:00",
+      "run_date": "2026-12-09"
     }
   },
-  "updated_at": "2026-12-08T07:55:43.020670+00:00"
+  "updated_at": "2026-12-09T07:15:31.375491+00:00"
 }
