@@ -1,35 +1,5 @@
 {
   "items": {
-    "b6568d97cd24c65d3f2a": {
-      "url": "https://www.qbitai.com/2026/11/507843.html",
-      "title": "腾讯混元跻身最强开源模型！一手实测Hy4：搭配WorkBuddy，多模态Agent交付力拉满",
-      "seen_at": "2026-11-10T04:23:23.530741+00:00",
-      "run_date": "2026-11-10"
-    },
-    "d9db3591d9370af4d3a1": {
-      "url": "https://www.infoq.cn/article/mBvmvcQ8a8ty2Ob1xN64?utm_source=rss&utm_medium=article",
-      "title": "不能把整个安全体系押在大模型上：AI 分诊 CVE，人工审查仍不能少",
-      "seen_at": "2026-11-10T04:23:23.530741+00:00",
-      "run_date": "2026-11-10"
-    },
-    "462ac583b38d4fe23b81": {
-      "url": "https://www.infoq.cn/article/YPQyY6bqhzhtO8MN6XUb?utm_source=rss&utm_medium=article",
-      "title": "不想当管理者，就用不好 Coding Agent？Anthropic 工程师长文谈 Agent 管理实战",
-      "seen_at": "2026-11-10T04:23:23.530741+00:00",
-      "run_date": "2026-11-10"
-    },
-    "08c1e5245ddcff273db3": {
-      "url": "https://www.infoq.cn/article/CUgMFMX7uRJNMec1pfYo?utm_source=rss&utm_medium=article",
-      "title": "AI越来越聪明，企业却快管不住了：Gartner 2027年十大趋势，智能体治理成新战场",
-      "seen_at": "2026-11-10T04:23:23.530741+00:00",
-      "run_date": "2026-11-10"
-    },
-    "cf9d289536a1e943c556": {
-      "url": "https://www.qbitai.com/2026/11/508603.html",
-      "title": "基元律动发布NeoHorse-1.5-Flash Preview，Agent模型RSI进入第二轮迭代",
-      "seen_at": "2026-11-10T04:23:23.530741+00:00",
-      "run_date": "2026-11-10"
-    },
     "cf930c91983596bc24ff": {
       "url": "https://www.infoq.cn/article/juu2R26yD8B6ABUEQuWB?utm_source=rss&utm_medium=article",
       "title": "接大模型别再自己配 Key、搭代理了，火山引擎 IGA Pages 一步搞定",
@@ -1265,7 +1235,61 @@
       "title": "千问创作上线HappyWan，首次生成限时免费",
       "seen_at": "2026-12-09T07:15:31.375491+00:00",
       "run_date": "2026-12-09"
+    },
+    "f1c71de69b34f267d829": {
+      "url": "https://aws.amazon.com/cn/blogs/china/agent-dlc-gaming-intelligent-system/",
+      "title": "Agent DLC 实战：三支团队在游戏沙盒里评估和进化多智能体系统",
+      "seen_at": "2026-12-10T10:54:22.852104+00:00",
+      "run_date": "2026-12-10"
+    },
+    "e37bfb5db33c3abde3d4": {
+      "url": "https://aws.amazon.com/cn/blogs/china/pagsmile-based-on-amazon-bedrock-agentcore-mcp/",
+      "title": "Pagsmile 基于 Amazon Bedrock AgentCore 与 MCP 的支付业务智能运维实践",
+      "seen_at": "2026-12-10T10:54:22.852104+00:00",
+      "run_date": "2026-12-10"
+    },
+    "454227700843483957b4": {
+      "url": "https://www.qbitai.com/2026/12/516148.html",
+      "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+      "seen_at": "2026-12-10T10:54:22.852104+00:00",
+      "run_date": "2026-12-10"
+    },
+    "8f34b3310c72dc3aef60": {
+      "url": "https://www.qbitai.com/2026/12/516163.html",
+      "title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
+      "seen_at": "2026-12-10T10:54:22.852104+00:00",
+      "run_date": "2026-12-10"
+    },
+    "9f00989698c06804eea5": {
+      "url": "https://www.infoq.cn/article/0VoMNfWX443xsH9bkoO9?utm_source=rss&utm_medium=article",
+      "title": "AI 原生架构的演进与治理：基于网关、沙箱与异构调度构建生产级智能体底座｜AICon北京",
+      "seen_at": "2026-12-10T10:54:22.852104+00:00",
+      "run_date": "2026-12-10"
+    },
+    "09eea956aa12d8ebf9db": {
+      "url": "https://www.infoq.cn/article/dd9EKWeQLqQYxIRDAJYf?utm_source=rss&utm_medium=article",
+      "title": "谷歌全面放开企业级 Agent，把 OpenAI 和 Claude 变成自家插件",
+      "seen_at": "2026-12-10T10:54:22.852104+00:00",
+      "run_date": "2026-12-10"
+    },
+    "b67d9cd37f5e708bf9af": {
+      "url": "https://www.infoq.cn/article/KgVsHfX3OEDCkQ0rXELM?utm_source=rss&utm_medium=article",
+      "title": "机器人开始自己改代码了！港大罗平团队成功率提升近40%，超越 GPT-6 Astra",
+      "seen_at": "2026-12-10T10:54:22.852104+00:00",
+      "run_date": "2026-12-10"
+    },
+    "5b02b6586051d41a99b9": {
+      "url": "https://www.qbitai.com/2026/12/516185.html",
+      "title": "暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体",
+      "seen_at": "2026-12-10T10:54:22.852104+00:00",
+      "run_date": "2026-12-10"
+    },
+    "d4debc53822f810b6ed6": {
+      "url": "https://www.qbitai.com/2026/12/516116.html",
+      "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+      "seen_at": "2026-12-10T10:54:22.852104+00:00",
+      "run_date": "2026-12-10"
     }
   },
-  "updated_at": "2026-12-09T07:15:31.375491+00:00"
+  "updated_at": "2026-12-10T10:54:22.852104+00:00"
 }
