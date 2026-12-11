@@ -1,53 +1,5 @@
 {
   "items": {
-    "cf930c91983596bc24ff": {
-      "url": "https://www.infoq.cn/article/juu2R26yD8B6ABUEQuWB?utm_source=rss&utm_medium=article",
-      "title": "接大模型别再自己配 Key、搭代理了，火山引擎 IGA Pages 一步搞定",
-      "seen_at": "2026-11-11T02:19:44.830296+00:00",
-      "run_date": "2026-11-11"
-    },
-    "ca192702438e5529e67e": {
-      "url": "https://www.infoq.cn/article/Ou4l4aD7zvUzXWXsWJfY?utm_source=rss&utm_medium=article",
-      "title": "成本仅1/3！Meta 新模型 Muse Ember 硬刚 Claude Haiku 5.5",
-      "seen_at": "2026-11-11T02:19:44.830296+00:00",
-      "run_date": "2026-11-11"
-    },
-    "195062d1151f95c23e77": {
-      "url": "https://www.infoq.cn/article/STFszc8JxPkXGeV9QRH3?utm_source=rss&utm_medium=article",
-      "title": "突破 Kubernetes 的 CPU 抽象，Uber 为异构服务器重新定义“一核”",
-      "seen_at": "2026-11-11T02:19:44.830296+00:00",
-      "run_date": "2026-11-11"
-    },
-    "0f68add129cc47aab959": {
-      "url": "https://www.infoq.cn/article/yuRNB72KsEbjGYSkV7FY?utm_source=rss&utm_medium=article",
-      "title": "Airbnb 借助 Chronon 将推荐延迟从两天缩短至秒级",
-      "seen_at": "2026-11-11T02:19:44.830296+00:00",
-      "run_date": "2026-11-11"
-    },
-    "c53ee1fb28dfffe8113e": {
-      "url": "https://www.qbitai.com/2026/11/509017.html",
-      "title": "从芯片到千比特整机，超导量子计算还有一场硬仗",
-      "seen_at": "2026-11-11T02:19:44.830296+00:00",
-      "run_date": "2026-11-11"
-    },
-    "625967e145c27309246f": {
-      "url": "https://www.infoq.cn/article/Y7lTO7Q1M8oN5JhxhirK?utm_source=rss&utm_medium=article",
-      "title": "DeepSeek Harness 日活154万，官方开始给插件作者发Token：Agent 生态要靠开发者了",
-      "seen_at": "2026-11-11T02:19:44.830296+00:00",
-      "run_date": "2026-11-11"
-    },
-    "610479d40c6879abc028": {
-      "url": "https://www.qbitai.com/2026/11/508991.html",
-      "title": "成立四个月，融资过亿美金：TensorWorld物原科技要跑通“物理真实”路线",
-      "seen_at": "2026-11-11T02:19:44.830296+00:00",
-      "run_date": "2026-11-11"
-    },
-    "4fe1ed0f9c256675b83a": {
-      "url": "https://www.qbitai.com/2026/11/508996.html",
-      "title": "从“一脑多机”到“一脑多手”，蚂蚁灵波开源LingBot-Touch触觉基础模型",
-      "seen_at": "2026-11-11T02:19:44.830296+00:00",
-      "run_date": "2026-11-11"
-    },
     "81e7548397ef9d4b9726": {
       "url": "https://www.qbitai.com/2026/11/509085.html",
       "title": "卷起来了！11月11日，大模型厂商在天猫打5折",
@@ -1289,7 +1241,55 @@
       "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
       "seen_at": "2026-12-10T10:54:22.852104+00:00",
       "run_date": "2026-12-10"
+    },
+    "6e39d0542aa79481bbeb": {
+      "url": "https://www.qbitai.com/2026/12/516393.html",
+      "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
+      "seen_at": "2026-12-11T11:50:13.006492+00:00",
+      "run_date": "2026-12-11"
+    },
+    "ad72f487775b4723a60a": {
+      "url": "https://www.qbitai.com/2026/12/516244.html",
+      "title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
+      "seen_at": "2026-12-11T11:50:13.006492+00:00",
+      "run_date": "2026-12-11"
+    },
+    "62fe1bb9d9493b7f6fcc": {
+      "url": "https://aws.amazon.com/cn/blogs/china/based-on-amazon-batch-fluka-elastic-solution/",
+      "title": "从单机到千核：基于 Amazon Batch 的 FLUKA 蒙特卡洛弹性并行方案",
+      "seen_at": "2026-12-11T11:50:13.006492+00:00",
+      "run_date": "2026-12-11"
+    },
+    "32e335f5554bea6f396c": {
+      "url": "https://www.infoq.cn/article/PZOkZFrteRTrU2H4XtDH?utm_source=rss&utm_medium=article",
+      "title": "跑分不及GPT Image 2.6，但网友实测发现 Nano Banana 3 更有生产力",
+      "seen_at": "2026-12-11T11:50:13.006492+00:00",
+      "run_date": "2026-12-11"
+    },
+    "30e1525c213be66de0f8": {
+      "url": "https://www.infoq.cn/article/CNexhxQG6zPA3WLMQH6K?utm_source=rss&utm_medium=article",
+      "title": "Claude 写了 800 行脚本完成迁移，备份却挂了 48 小时：Yelp 复盘 EKS 上云的隐藏风险",
+      "seen_at": "2026-12-11T11:50:13.006492+00:00",
+      "run_date": "2026-12-11"
+    },
+    "de4d887e5393f4508f56": {
+      "url": "https://www.infoq.cn/article/ISMkoZNtxhHdZz5YcRG0?utm_source=rss&utm_medium=article",
+      "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+      "seen_at": "2026-12-11T11:50:13.006492+00:00",
+      "run_date": "2026-12-11"
+    },
+    "2f257c26df9d388d5fa6": {
+      "url": "https://developer.nvidia.cn/blog/develop-nvidia-optix-applications-faster-with-mockoptix/",
+      "title": "使用 MockOptix 更快地开发 NVIDIA OptiX 应用",
+      "seen_at": "2026-12-11T11:50:13.006492+00:00",
+      "run_date": "2026-12-11"
+    },
+    "e44c21ab20061cc8f989": {
+      "url": "https://www.qbitai.com/2026/12/516318.html",
+      "title": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声",
+      "seen_at": "2026-12-11T11:50:13.006492+00:00",
+      "run_date": "2026-12-11"
     }
   },
-  "updated_at": "2026-12-10T10:54:22.852104+00:00"
+  "updated_at": "2026-12-11T11:50:13.006492+00:00"
 }
