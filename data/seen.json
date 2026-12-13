@@ -1,41 +1,5 @@
 {
   "items": {
-    "97f42351252ead487d8f": {
-      "url": "https://www.infoq.cn/article/E7QKIMUz3h0G0IE5Paii?utm_source=rss&utm_medium=article",
-      "title": "谷歌发布首款决策模型 Gemini Decision 1：9 项测试拿下 7 项第一，准确率最高92.2%",
-      "seen_at": "2026-11-13T02:59:37.870451+00:00",
-      "run_date": "2026-11-13"
-    },
-    "8c5ae65394316728ff2a": {
-      "url": "https://www.qbitai.com/2026/11/509404.html",
-      "title": "从通用大模型到学习过程智能，AI如何真正进入课堂？",
-      "seen_at": "2026-11-13T02:59:37.870451+00:00",
-      "run_date": "2026-11-13"
-    },
-    "646ae2790ece77f7efa3": {
-      "url": "https://www.qbitai.com/2026/11/509440.html",
-      "title": "多模态“源神”！MiniMax开源SOTA生图模型，原生4K，一张两毛",
-      "seen_at": "2026-11-13T02:59:37.870451+00:00",
-      "run_date": "2026-11-13"
-    },
-    "59158ef9abed6217fafb": {
-      "url": "https://www.infoq.cn/article/COuPKpA6rTf05C6JM10y?utm_source=rss&utm_medium=article",
-      "title": "智能体 AI 架构中记忆、知识与上下文的系统化方案",
-      "seen_at": "2026-11-13T02:59:37.870451+00:00",
-      "run_date": "2026-11-13"
-    },
-    "1630b4ba334a91fe5cbf": {
-      "url": "https://www.qbitai.com/2026/11/509224.html",
-      "title": "纯代码造《后室》，116秒切20种画风！文心新模型玩嗨了",
-      "seen_at": "2026-11-13T02:59:37.870451+00:00",
-      "run_date": "2026-11-13"
-    },
-    "009b884a0844391d2560": {
-      "url": "https://aws.amazon.com/cn/blogs/china/security-aws-continuum-aws-waf-build-security-event/",
-      "title": "从安全头条到代码补丁：用 AWS Continuum 与 AWS WAF 构建安全事件雷达",
-      "seen_at": "2026-11-13T02:59:37.870451+00:00",
-      "run_date": "2026-11-13"
-    },
     "5d9000a2b33dcaf025c2": {
       "url": "https://aws.amazon.com/cn/blogs/china/ai-training-inference-aws-storage-service-practice/",
       "title": "AI 训练与推理场景下 AWS 存储服务选型实践",
@@ -1289,7 +1253,25 @@
       "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
       "seen_at": "2026-12-12T12:00:21.223442+00:00",
       "run_date": "2026-12-12"
+    },
+    "5cc5fabe5f8909246ebb": {
+      "url": "https://www.infoq.cn/article/PdR8vDsy5Y5CFo6zMa53?utm_source=rss&utm_medium=article",
+      "title": "快手 Vision 设计 Agent 的多智能体与人机协同实践｜AICon北京",
+      "seen_at": "2026-12-13T09:49:50.085835+00:00",
+      "run_date": "2026-12-13"
+    },
+    "3793af28a95593493cc5": {
+      "url": "https://www.qbitai.com/2026/12/516713.html",
+      "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+      "seen_at": "2026-12-13T09:49:50.085835+00:00",
+      "run_date": "2026-12-13"
+    },
+    "9a7925a12e64ea428927": {
+      "url": "https://www.qbitai.com/2026/12/516721.html",
+      "title": "Qwen-SVG离大谱，连声音都能Coding了",
+      "seen_at": "2026-12-13T09:49:50.085835+00:00",
+      "run_date": "2026-12-13"
     }
   },
-  "updated_at": "2026-12-12T12:00:21.223442+00:00"
+  "updated_at": "2026-12-13T09:49:50.085835+00:00"
 }
