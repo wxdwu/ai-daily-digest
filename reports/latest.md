@@ -1,5 +1,6 @@
-AI Agent 与大模型成为今日焦点
+AI Agent 与 AI Infra 成为今日焦点
 
-1. [快手 Vision 设计 Agent 的多智能体与人机协同实践｜AICon北京](https://www.infoq.cn/article/PdR8vDsy5Y5CFo6zMa53?utm_source=rss&utm_medium=article)
-2. [通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027](https://www.qbitai.com/2026/12/516713.html)
-3. [Qwen-SVG离大谱，连声音都能Coding了](https://www.qbitai.com/2026/12/516721.html)
+1. [IDE 退居二线、自家 Coding Agent 难敌 Claude Code：JetBrains 复盘败局与出路](https://www.infoq.cn/article/RJ7irfhhxdy5PpNDCpQh?utm_source=rss&utm_medium=article)
+2. [机器人“ChatGPT 时刻”或大幅提前！大晓机器人董事长王晓刚：具身智能不存在卖模型的生意](https://www.infoq.cn/article/tdSe9QkHfQDXuy5k7Nj9?utm_source=rss&utm_medium=article)
+3. [经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027](https://www.qbitai.com/2026/12/516805.html)
+4. [GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2](https://www.qbitai.com/2026/12/516739.html)

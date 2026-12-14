@@ -1,41 +1,5 @@
 {
   "items": {
-    "5d9000a2b33dcaf025c2": {
-      "url": "https://aws.amazon.com/cn/blogs/china/ai-training-inference-aws-storage-service-practice/",
-      "title": "AI 训练与推理场景下 AWS 存储服务选型实践",
-      "seen_at": "2026-11-14T02:45:46.882121+00:00",
-      "run_date": "2026-11-14"
-    },
-    "60acb1cb55607cff5cb7": {
-      "url": "https://www.infoq.cn/article/MU0txcPXXuGdGKBNa6a2?utm_source=rss&utm_medium=article",
-      "title": "容器隔离还不够：Edera 从虚拟机监控器层限制 AI 智能体",
-      "seen_at": "2026-11-14T02:45:46.882121+00:00",
-      "run_date": "2026-11-14"
-    },
-    "091d2ad204f7a311e1cd": {
-      "url": "https://www.infoq.cn/article/1pCuIRtm5HYwTyR4fIhA?utm_source=rss&utm_medium=article",
-      "title": "Docker 呼吁通过隔离与治理保障智能体安全",
-      "seen_at": "2026-11-14T02:45:46.882121+00:00",
-      "run_date": "2026-11-14"
-    },
-    "71c8443a427d047e0100": {
-      "url": "https://www.infoq.cn/article/AVoPIHgU8BvWY12j1sQ5?utm_source=rss&utm_medium=article",
-      "title": "在银行业为基于 Kubernetes 的平台打造云原生文化",
-      "seen_at": "2026-11-14T02:45:46.882121+00:00",
-      "run_date": "2026-11-14"
-    },
-    "e25e8d06074413b2daf7": {
-      "url": "https://www.qbitai.com/2026/11/509663.html",
-      "title": "高难盲测超越GPT-6-Astra与Opus-5！无界前沿开源Fx-Bio-1031，把RSI带进生命科学",
-      "seen_at": "2026-11-14T02:45:46.882121+00:00",
-      "run_date": "2026-11-14"
-    },
-    "c7767a8522695116b8b2": {
-      "url": "https://www.infoq.cn/article/joYjCTbwWFSkbACK5lje?utm_source=rss&utm_medium=article",
-      "title": "谷歌推出 LiteRT Tensor API，用于构建、定制与优化端侧机器学习模型",
-      "seen_at": "2026-11-14T02:45:46.882121+00:00",
-      "run_date": "2026-11-14"
-    },
     "f74c799cfc28474a7ca1": {
       "url": "https://www.qbitai.com/2026/11/510232.html",
       "title": "「史上最严」湿实验预测基准发布！推理拉满、算力翻5倍也白搭",
@@ -1271,7 +1235,31 @@
       "title": "Qwen-SVG离大谱，连声音都能Coding了",
       "seen_at": "2026-12-13T09:49:50.085835+00:00",
       "run_date": "2026-12-13"
+    },
+    "1ec93f62bde8a791f5fc": {
+      "url": "https://www.infoq.cn/article/RJ7irfhhxdy5PpNDCpQh?utm_source=rss&utm_medium=article",
+      "title": "IDE 退居二线、自家 Coding Agent 难敌 Claude Code：JetBrains 复盘败局与出路",
+      "seen_at": "2026-12-14T10:18:20.552834+00:00",
+      "run_date": "2026-12-14"
+    },
+    "f4844934b182714c06c7": {
+      "url": "https://www.infoq.cn/article/tdSe9QkHfQDXuy5k7Nj9?utm_source=rss&utm_medium=article",
+      "title": "机器人“ChatGPT 时刻”或大幅提前！大晓机器人董事长王晓刚：具身智能不存在卖模型的生意",
+      "seen_at": "2026-12-14T10:18:20.552834+00:00",
+      "run_date": "2026-12-14"
+    },
+    "1e3d8086e6e4aca9a38c": {
+      "url": "https://www.qbitai.com/2026/12/516805.html",
+      "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
+      "seen_at": "2026-12-14T10:18:20.552834+00:00",
+      "run_date": "2026-12-14"
+    },
+    "0f2ab5499a4d46fd2d21": {
+      "url": "https://www.qbitai.com/2026/12/516739.html",
+      "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
+      "seen_at": "2026-12-14T10:18:20.552834+00:00",
+      "run_date": "2026-12-14"
     }
   },
-  "updated_at": "2026-12-13T09:49:50.085835+00:00"
+  "updated_at": "2026-12-14T10:18:20.552834+00:00"
 }
