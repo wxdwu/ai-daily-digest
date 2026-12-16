@@ -1,12 +1,12 @@
-大模型与 AI 最新动态 成为今日焦点
+AI Infra 与大模型成为今日焦点
 
-1. [OpenAI 为 ChatGPT 搭建基于大模型的广告体系，年化收入达 10 亿美元](https://www.infoq.cn/article/iJ1UacFFpObTVAHNzwKm?utm_source=rss&utm_medium=article)
-2. [不抽帧、不上云，如何让多模态大模型实时看懂视频](https://www.infoq.cn/article/WSolFmmYpsRoNhxjjFqw?utm_source=rss&utm_medium=article)
-3. [企业 SSO 与 Amazon Bedrock AgentCore Gateway 实践：以 Codex 中按员工身份授权 Web Search 为例](https://aws.amazon.com/cn/blogs/china/enterprise-sso-amazon-bedrock-agentcore-gateway-practice-codex/)
-4. [NVIDIA 网络技术赋能 R-Xray：面向 RDMA 网卡、具备亚微秒级事件分辨率的传输层诊断](https://developer.nvidia.cn/blog/nvidia-networking-r-xray-sub-microsecond-transport-diagnostics-rdma-nics/)
-5. [RSI不止在模型层：算力底座也要从“人优化系统”走向“系统优化系统”丨无问芯穹@MEET2027](https://www.qbitai.com/2026/12/517135.html)
-6. [AI Agent 如何进入实时交易系统：货拉拉的三个实践与一套工程方法论](https://www.infoq.cn/article/9SfwDvwAAcryld3A08d8?utm_source=rss&utm_medium=article)
-7. [谷歌发布 A2UI 1.0，支持面向智能体界面的双向函数调用](https://www.infoq.cn/article/ZJuOTw3W2pRUNUqK7XYK?utm_source=rss&utm_medium=article)
-8. [AWS 重新推出 Amplify：集成 Postgres、支持智能体部署的全栈平台](https://www.infoq.cn/article/SwNNoNWJYP9vhbD8xSyW?utm_source=rss&utm_medium=article)
-9. [亚马逊云科技 re:Invent 2026 回顾：AI 智能体、基础设施和数据库成为焦点](https://www.infoq.cn/article/bIikPAJSot8dNbNGew9h?utm_source=rss&utm_medium=article)
-10. [百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山](https://www.qbitai.com/2026/12/517193.html)
+1. [具身智能爆发，国产算力能否撑起机器人的“虚拟训练场”](https://www.infoq.cn/article/ZMwLTJAT6ToRKYfszb2E?utm_source=rss&utm_medium=article)
+2. [不只是Memory：Ontology如何让Coding Agent越用越懂项目](https://www.infoq.cn/article/72edR9C3EYF0VLu9aU5e?utm_source=rss&utm_medium=article)
+3. [开放权重 LLM 微调实践（一）：级联语音智能体为什么要微调，以及如何选择训练方法](https://aws.amazon.com/cn/blogs/china/llm-practice-speech-intelligent-why-how/)
+4. [企业 SSO 与 Amazon Bedrock AgentCore Gateway 实践：以 Codex 中按员工身份授权 Web Search 为例](https://aws.amazon.com/cn/blogs/china/enterprise-sso-amazon-bedrock-agentcore-gateway-practice-codex/)
+5. [读懂 Linux iowait：在 Amazon EC2 上用 eBPF 分层定位 I/O 延迟](https://aws.amazon.com/cn/blogs/china/understand-linux-iowait-amazon-ec2-ebpf-layer-i-o/)
+6. [NVIDIA 网络技术赋能 R-Xray：面向 RDMA 网卡、具备亚微秒级事件分辨率的传输层诊断](https://developer.nvidia.cn/blog/nvidia-networking-r-xray-sub-microsecond-transport-diagnostics-rdma-nics/)
+7. [Android App 接入 AI Agent 没那么简单：一位 Android 开发者的踩坑实录](https://www.infoq.cn/article/hGGePA7XF9DzyStkBjKj?utm_source=rss&utm_medium=article)
+8. [倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了](https://www.qbitai.com/2026/12/517350.html)
+9. [正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍](https://www.qbitai.com/2026/12/517336.html)
+10. [国产AI用代码重建了整个卢浮宫，居然还是个Flash模型](https://www.qbitai.com/2026/12/517454.html)

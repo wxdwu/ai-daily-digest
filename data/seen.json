@@ -1,23 +1,5 @@
 {
   "items": {
-    "eeb6821306110da03b49": {
-      "url": "https://aws.amazon.com/cn/blogs/china/bedrock-managed-agents-aws-lambda-microvms-build-ai-agent/",
-      "title": "从对话到执行：基于 Amazon Bedrock Managed Agents 与 AWS Lambda MicroVMs 构建 AI Agent",
-      "seen_at": "2026-11-16T02:25:57.211527+00:00",
-      "run_date": "2026-11-16"
-    },
-    "82190b5f5740317de14e": {
-      "url": "https://www.infoq.cn/article/0IpE2EOypcqMFtL7z4z1?utm_source=rss&utm_medium=article",
-      "title": "GitLab 19.5 发布，将智能体开发纳入可治理的 DevOps 平台能力",
-      "seen_at": "2026-11-16T02:25:57.211527+00:00",
-      "run_date": "2026-11-16"
-    },
-    "2c41d0f5cfe7022a293f": {
-      "url": "https://www.infoq.cn/article/fZSEkDatL9xajG8PVi7G?utm_source=rss&utm_medium=article",
-      "title": "闭环 AI 自我进化：从 Skill、Harness 到模型训练与评估｜AICon北京",
-      "seen_at": "2026-11-16T02:25:57.211527+00:00",
-      "run_date": "2026-11-16"
-    },
     "e3ac2e9f1c7fc7ae38ab": {
       "url": "https://www.infoq.cn/article/8TySw9wzqf0l90keJUNf?utm_source=rss&utm_medium=article",
       "title": "Codex、Claude Code 都卷完了，居然还能跑出黑马？整个产品，现在都可以是一个提示词",
@@ -1251,13 +1233,13 @@
     "0750d603306f58418f2d": {
       "url": "https://aws.amazon.com/cn/blogs/china/enterprise-sso-amazon-bedrock-agentcore-gateway-practice-codex/",
       "title": "企业 SSO 与 Amazon Bedrock AgentCore Gateway 实践：以 Codex 中按员工身份授权 Web Search 为例",
-      "seen_at": "2026-12-15T16:17:14.159983+00:00",
+      "seen_at": "2026-12-16T09:59:34.105885+00:00",
       "run_date": "2026-12-16"
     },
     "3a86f39ec8137050d1b4": {
       "url": "https://developer.nvidia.cn/blog/nvidia-networking-r-xray-sub-microsecond-transport-diagnostics-rdma-nics/",
       "title": "NVIDIA 网络技术赋能 R-Xray：面向 RDMA 网卡、具备亚微秒级事件分辨率的传输层诊断",
-      "seen_at": "2026-12-15T16:17:14.159983+00:00",
+      "seen_at": "2026-12-16T09:59:34.105885+00:00",
       "run_date": "2026-12-16"
     },
     "dc67a4d9509d6a7c9caa": {
@@ -1295,7 +1277,55 @@
       "title": "百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山",
       "seen_at": "2026-12-15T16:17:14.159983+00:00",
       "run_date": "2026-12-16"
+    },
+    "227fecb6909ee0816658": {
+      "url": "https://www.infoq.cn/article/ZMwLTJAT6ToRKYfszb2E?utm_source=rss&utm_medium=article",
+      "title": "具身智能爆发，国产算力能否撑起机器人的“虚拟训练场”？",
+      "seen_at": "2026-12-16T09:59:34.105885+00:00",
+      "run_date": "2026-12-16"
+    },
+    "3de102567bd20f044029": {
+      "url": "https://www.infoq.cn/article/72edR9C3EYF0VLu9aU5e?utm_source=rss&utm_medium=article",
+      "title": "不只是Memory：Ontology如何让Coding Agent越用越懂项目？",
+      "seen_at": "2026-12-16T09:59:34.105885+00:00",
+      "run_date": "2026-12-16"
+    },
+    "cfb7fc9dbf0f744cd7d9": {
+      "url": "https://aws.amazon.com/cn/blogs/china/llm-practice-speech-intelligent-why-how/",
+      "title": "开放权重 LLM 微调实践（一）：级联语音智能体为什么要微调，以及如何选择训练方法",
+      "seen_at": "2026-12-16T09:59:34.105885+00:00",
+      "run_date": "2026-12-16"
+    },
+    "788d15cafcd63f7a5c28": {
+      "url": "https://aws.amazon.com/cn/blogs/china/understand-linux-iowait-amazon-ec2-ebpf-layer-i-o/",
+      "title": "读懂 Linux iowait：在 Amazon EC2 上用 eBPF 分层定位 I/O 延迟",
+      "seen_at": "2026-12-16T09:59:34.105885+00:00",
+      "run_date": "2026-12-16"
+    },
+    "5a765693da22131c8d32": {
+      "url": "https://www.infoq.cn/article/hGGePA7XF9DzyStkBjKj?utm_source=rss&utm_medium=article",
+      "title": "Android App 接入 AI Agent 没那么简单：一位 Android 开发者的踩坑实录",
+      "seen_at": "2026-12-16T09:59:34.105885+00:00",
+      "run_date": "2026-12-16"
+    },
+    "6045912f98e50994bfd7": {
+      "url": "https://www.qbitai.com/2026/12/517350.html",
+      "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
+      "seen_at": "2026-12-16T09:59:34.105885+00:00",
+      "run_date": "2026-12-16"
+    },
+    "6a8025522ee1d1c6affd": {
+      "url": "https://www.qbitai.com/2026/12/517336.html",
+      "title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
+      "seen_at": "2026-12-16T09:59:34.105885+00:00",
+      "run_date": "2026-12-16"
+    },
+    "a2b5aeb2ba0c91c3c27e": {
+      "url": "https://www.qbitai.com/2026/12/517454.html",
+      "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
+      "seen_at": "2026-12-16T09:59:34.105885+00:00",
+      "run_date": "2026-12-16"
     }
   },
-  "updated_at": "2026-12-15T16:17:14.159983+00:00"
+  "updated_at": "2026-12-16T09:59:34.105885+00:00"
 }
