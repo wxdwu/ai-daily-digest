@@ -1325,7 +1325,43 @@
       "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
       "seen_at": "2026-12-16T09:59:34.105885+00:00",
       "run_date": "2026-12-16"
+    },
+    "31d64b429022c1694162": {
+      "url": "https://www.qbitai.com/2026/12/517511.html",
+      "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
+      "seen_at": "2026-12-17T02:54:24.102625+00:00",
+      "run_date": "2026-12-17"
+    },
+    "a9f38916995c08053a47": {
+      "url": "https://www.qbitai.com/2026/12/517503.html",
+      "title": "别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 | MEET2027",
+      "seen_at": "2026-12-17T02:54:24.102625+00:00",
+      "run_date": "2026-12-17"
+    },
+    "1dad0417d4165baacfd7": {
+      "url": "https://www.infoq.cn/article/vOkNcFG8lbkdHfploH26?utm_source=rss&utm_medium=article",
+      "title": "从 AI IDE 到 Agentic 工程系统，Kiro 如何拓展软件开发的边界？",
+      "seen_at": "2026-12-17T02:54:24.102625+00:00",
+      "run_date": "2026-12-17"
+    },
+    "18bad5293ef5e9163b25": {
+      "url": "https://www.infoq.cn/article/1tifluuQ7KWJxlm9WEqs?utm_source=rss&utm_medium=article",
+      "title": "亚马逊推出 Ergo：一款 1.1 万亿参数开放权重智能体模型",
+      "seen_at": "2026-12-17T02:54:24.102625+00:00",
+      "run_date": "2026-12-17"
+    },
+    "021dbf03d9834189a567": {
+      "url": "https://www.infoq.cn/article/5TAfKk3ND09KmIfJD7uf?utm_source=rss&utm_medium=article",
+      "title": "OpenAI 推出 AI 驱动的性能工厂，保障 ChatGPT 高速稳定运行",
+      "seen_at": "2026-12-17T02:54:24.102625+00:00",
+      "run_date": "2026-12-17"
+    },
+    "ffafde0ae65e456c6d28": {
+      "url": "https://www.infoq.cn/article/ImCeztmy0K1yEOMiTWwi?utm_source=rss&utm_medium=article",
+      "title": "System-1 模型如何炼成：LingDT-Decision 的后训练实践｜AICon北京",
+      "seen_at": "2026-12-17T02:54:24.102625+00:00",
+      "run_date": "2026-12-17"
     }
   },
-  "updated_at": "2026-12-16T09:59:34.105885+00:00"
+  "updated_at": "2026-12-17T02:54:24.102625+00:00"
 }
