@@ -1,65 +1,5 @@
 {
   "items": {
-    "e3ac2e9f1c7fc7ae38ab": {
-      "url": "https://www.infoq.cn/article/8TySw9wzqf0l90keJUNf?utm_source=rss&utm_medium=article",
-      "title": "Codex、Claude Code 都卷完了，居然还能跑出黑马？整个产品，现在都可以是一个提示词",
-      "seen_at": "2026-11-17T04:49:55.851747+00:00",
-      "run_date": "2026-11-17"
-    },
-    "340235df39d10916f4b7": {
-      "url": "https://www.infoq.cn/article/LjVeWVAsBWwaiifdMRiu?utm_source=rss&utm_medium=article",
-      "title": "DigitalOcean Managed Agents为AI智能体提供托管云基础设施",
-      "seen_at": "2026-11-17T04:49:55.851747+00:00",
-      "run_date": "2026-11-17"
-    },
-    "912d89d24c8c7231841f": {
-      "url": "https://www.infoq.cn/article/NWmk4epBL0jPAUtpKSKb?utm_source=rss&utm_medium=article",
-      "title": "DeepSeek又来掀桌子了！官方App全套能力开放API，联网搜索价格不到OpenAI、Claude的8%",
-      "seen_at": "2026-11-17T04:49:55.851747+00:00",
-      "run_date": "2026-11-17"
-    },
-    "6b65221b888141e25c81": {
-      "url": "https://blogs.nvidia.cn/blog/nvidia-introduces-nemotron-for-science-to-accelerate-discoveries-with-agents/",
-      "title": "NVIDIA 推出 Nemotron for Science，借助智能体加速科学发现",
-      "seen_at": "2026-11-17T04:49:55.851747+00:00",
-      "run_date": "2026-11-17"
-    },
-    "8a3464d84da6256940e3": {
-      "url": "https://www.qbitai.com/2026/11/510486.html",
-      "title": "阿里正式发布Qwen4，智能体及编程能力进阶，迈向真实全场景",
-      "seen_at": "2026-11-17T04:49:55.851747+00:00",
-      "run_date": "2026-11-17"
-    },
-    "fb8820eb91d6bc77b1c9": {
-      "url": "https://aws.amazon.com/cn/blogs/china/aws-agentcore-entra-id-authentication-practice-using/",
-      "title": "AWS 中国区域 AgentCore 与世纪互联 Entra ID 认证实践：（一）使用企业账号安全访问业务工具",
-      "seen_at": "2026-11-17T04:49:55.851747+00:00",
-      "run_date": "2026-11-17"
-    },
-    "67ca18977628ff8d07fd": {
-      "url": "https://www.infoq.cn/article/ah2izwCUPxX2y1herN7b?utm_source=rss&utm_medium=article",
-      "title": "Uber Eats重建搜索流水线，端到端延迟降低50%",
-      "seen_at": "2026-11-17T04:49:55.851747+00:00",
-      "run_date": "2026-11-17"
-    },
-    "0221c14b1e2137203095": {
-      "url": "https://www.infoq.cn/article/yV89L6iMCqSLDHeSoLxo?utm_source=rss&utm_medium=article",
-      "title": "Docker Sandbox Kit规范：将AI智能体权限打包为OCI镜像",
-      "seen_at": "2026-11-17T04:49:55.851747+00:00",
-      "run_date": "2026-11-17"
-    },
-    "deb45bd13c2295a85362": {
-      "url": "https://www.qbitai.com/2026/11/510416.html",
-      "title": "龙芯、海光老兵集结，通研院孵化的AGI芯片公司浮出水面！半年连融数亿元",
-      "seen_at": "2026-11-17T04:49:55.851747+00:00",
-      "run_date": "2026-11-17"
-    },
-    "c4b8c6b32f12b6d3cb23": {
-      "url": "https://www.infoq.cn/article/3HFLOphp4vIUZl2s3Xsr?utm_source=rss&utm_medium=article",
-      "title": "Envoy Gateway 1.9.1强化安全性并解决棘手的升级问题",
-      "seen_at": "2026-11-17T04:49:55.851747+00:00",
-      "run_date": "2026-11-17"
-    },
     "7170f8000636724bb50a": {
       "url": "https://www.infoq.cn/article/X8xujm6xovp7z2YzWbpM?utm_source=rss&utm_medium=article",
       "title": "面向多智能体应用的大模型推理调度与缓存优化｜AICon北京",
@@ -1361,7 +1301,67 @@
       "title": "System-1 模型如何炼成：LingDT-Decision 的后训练实践｜AICon北京",
       "seen_at": "2026-12-17T02:54:24.102625+00:00",
       "run_date": "2026-12-17"
+    },
+    "8ff0d58d4a13116c906b": {
+      "url": "https://www.infoq.cn/article/ID6JaD188Bir1ildILN4?utm_source=rss&utm_medium=article",
+      "title": "谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说",
+      "seen_at": "2026-12-18T01:50:25.689039+00:00",
+      "run_date": "2026-12-18"
+    },
+    "5989a2d2df1637940c6a": {
+      "url": "https://www.qbitai.com/2026/12/517805.html",
+      "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+      "seen_at": "2026-12-18T01:50:25.689039+00:00",
+      "run_date": "2026-12-18"
+    },
+    "06bef0985a36874e4842": {
+      "url": "https://www.infoq.cn/article/S7QYrA9RNPsuSECMdtU5?utm_source=rss&utm_medium=article",
+      "title": "24岁伯克利退学，三年干出50亿美元独角兽！他预言：大模型每发一次，软件就得重写一次",
+      "seen_at": "2026-12-18T01:50:25.689039+00:00",
+      "run_date": "2026-12-18"
+    },
+    "d5b7a82dfd456cf918e0": {
+      "url": "https://www.qbitai.com/2026/12/517786.html",
+      "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
+      "seen_at": "2026-12-18T01:50:25.689039+00:00",
+      "run_date": "2026-12-18"
+    },
+    "3d0ed8af34a8759020d0": {
+      "url": "https://www.infoq.cn/article/FtvUuyMoHeWqicIqL840?utm_source=rss&utm_medium=article",
+      "title": "腾讯混元 Hy Image3.5 正式发布：2K 0.2 元一张，从单张出图走向 Agentic 成套创作",
+      "seen_at": "2026-12-18T01:50:25.689039+00:00",
+      "run_date": "2026-12-18"
+    },
+    "2eed80e14e6d953bdae0": {
+      "url": "https://www.infoq.cn/article/INmb8ZohQKDDrtoMf9Bk?utm_source=rss&utm_medium=article",
+      "title": "4.3 万个 Agent 同时开工：Anthropic 用八个月内部数据，给出“智能体规模化”第一份定量答案",
+      "seen_at": "2026-12-18T01:50:25.689039+00:00",
+      "run_date": "2026-12-18"
+    },
+    "003e19f95260b30f4b95": {
+      "url": "https://www.infoq.cn/article/pzKoB3DY4xykHSHE4YgK?utm_source=rss&utm_medium=article",
+      "title": "豆包座舱助手“双擎版”发布：新增端侧多模态能力，AIVA ME7首发搭载",
+      "seen_at": "2026-12-18T01:50:25.689039+00:00",
+      "run_date": "2026-12-18"
+    },
+    "74ba3744ab6137d1d9fa": {
+      "url": "https://www.infoq.cn/article/ETLLqQ71SbDg9tDUNoF5?utm_source=rss&utm_medium=article",
+      "title": "Meta 视频模型 Muse Video 2 杀疯了！视频生成三榜第一",
+      "seen_at": "2026-12-18T01:50:25.689039+00:00",
+      "run_date": "2026-12-18"
+    },
+    "203deaaf7d76e7d0d6d5": {
+      "url": "https://www.infoq.cn/article/HgbZ8jHOKNUcQp87RYVs?utm_source=rss&utm_medium=article",
+      "title": "继 OpenAI 之后，Google 也押注决策型 AI 模型",
+      "seen_at": "2026-12-18T01:50:25.689039+00:00",
+      "run_date": "2026-12-18"
+    },
+    "a0997b345a95315f3cb1": {
+      "url": "https://www.qbitai.com/2026/12/517829.html",
+      "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+      "seen_at": "2026-12-18T01:50:25.689039+00:00",
+      "run_date": "2026-12-18"
     }
   },
-  "updated_at": "2026-12-17T02:54:24.102625+00:00"
+  "updated_at": "2026-12-18T01:50:25.689039+00:00"
 }
