@@ -1,47 +1,5 @@
 {
   "items": {
-    "7170f8000636724bb50a": {
-      "url": "https://www.infoq.cn/article/X8xujm6xovp7z2YzWbpM?utm_source=rss&utm_medium=article",
-      "title": "面向多智能体应用的大模型推理调度与缓存优化｜AICon北京",
-      "seen_at": "2026-11-18T03:55:25.271175+00:00",
-      "run_date": "2026-11-18"
-    },
-    "979fee098252bdf01850": {
-      "url": "https://www.infoq.cn/article/JhBUwv1pHR3S986Ih0iJ?utm_source=rss&utm_medium=article",
-      "title": "openEuler 进军 Agentic Infra！主席熊伟：不讲大故事，先解决真问题",
-      "seen_at": "2026-11-18T03:55:25.271175+00:00",
-      "run_date": "2026-11-18"
-    },
-    "07f5dde8062e5db11c50": {
-      "url": "https://developer.nvidia.cn/blog/accelerating-fusion-plasma-gyrokinetic-simulations/",
-      "title": "把“人造太阳”搬上 GPU：用 CUDA C++ 加速聚变等离子体的回旋动理学模拟",
-      "seen_at": "2026-11-18T03:55:25.271175+00:00",
-      "run_date": "2026-11-18"
-    },
-    "8895c99a3536491531a0": {
-      "url": "https://www.infoq.cn/article/wy7Osc1cHY1U9gQR3pwH?utm_source=rss&utm_medium=article",
-      "title": "Vitest 5 通过共享 Vite 服务器、跟踪视图和更严格的测试默认设置来优先保障性能",
-      "seen_at": "2026-11-18T03:55:25.271175+00:00",
-      "run_date": "2026-11-18"
-    },
-    "68a9f5691dd1a167669c": {
-      "url": "https://blogs.nvidia.cn/blog/nvidia-board-of-directors-establishes-national-security-and-export-control-oversight-committee/",
-      "title": "NVIDIA 董事会成立国家安全和出口管制监督委员会",
-      "seen_at": "2026-11-18T03:55:25.271175+00:00",
-      "run_date": "2026-11-18"
-    },
-    "ee7d9e6cbc6d120179bc": {
-      "url": "https://www.infoq.cn/article/bZrW40XdHeMSkfOBxL2C?utm_source=rss&utm_medium=article",
-      "title": "阿里 Qwen4-Max 正式登场：单任务成本暴降 58%，前端编程全球第六",
-      "seen_at": "2026-11-18T03:55:25.271175+00:00",
-      "run_date": "2026-11-18"
-    },
-    "209abcfb8272bb039b2e": {
-      "url": "https://www.infoq.cn/article/wPiiddayboPKUEH6m4Ss?utm_source=rss&utm_medium=article",
-      "title": "Azure 版 LocalStack 进入公开预览阶段，安全设置会存储但不生效",
-      "seen_at": "2026-11-18T03:55:25.271175+00:00",
-      "run_date": "2026-11-18"
-    },
     "c37832ce6ed5b274511c": {
       "url": "https://www.infoq.cn/article/FrDlAvNIwkr8ttdvWMCC?utm_source=rss&utm_medium=article",
       "title": "800 个 MCP Server、5000 个工具，AI 智能体的“微服务危机”来了",
@@ -1361,7 +1319,31 @@
       "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
       "seen_at": "2026-12-18T01:50:25.689039+00:00",
       "run_date": "2026-12-18"
+    },
+    "249eaeec29ec03685bb2": {
+      "url": "https://aws.amazon.com/cn/blogs/china/ai-agent-understand-based-on-glue-data-catalog/",
+      "title": "让 AI Agent 读懂业务：基于 Glue Data Catalog 与 AWS Context 的语义层实践",
+      "seen_at": "2026-12-19T01:45:45.396971+00:00",
+      "run_date": "2026-12-19"
+    },
+    "d39d8ff34da96be93d02": {
+      "url": "https://aws.amazon.com/cn/blogs/china/amazon-bedrock-tool-use-build-conversational-ai/",
+      "title": "用 Amazon Bedrock Tool Use 构建可控的对话式业务交互：以茶饮 AI 点单为例",
+      "seen_at": "2026-12-19T01:45:45.396971+00:00",
+      "run_date": "2026-12-19"
+    },
+    "eafcb2aa5ca00a4e25b8": {
+      "url": "https://www.infoq.cn/article/ofixbeYa8lkBqSaSxvZB?utm_source=rss&utm_medium=article",
+      "title": "Hugging Face 推出容器仓库，用于托管 OCI 镜像及模型",
+      "seen_at": "2026-12-19T01:45:45.396971+00:00",
+      "run_date": "2026-12-19"
+    },
+    "a477851167f83cbdfea9": {
+      "url": "https://www.infoq.cn/article/5iZKUCNroi0pSY4u0HXa?utm_source=rss&utm_medium=article",
+      "title": "Laravel for Rust 开放公测：引入异步运行时与编译期安全保障",
+      "seen_at": "2026-12-19T01:45:45.396971+00:00",
+      "run_date": "2026-12-19"
     }
   },
-  "updated_at": "2026-12-18T01:50:25.689039+00:00"
+  "updated_at": "2026-12-19T01:45:45.396971+00:00"
 }
