@@ -1,65 +1,5 @@
 {
   "items": {
-    "c37832ce6ed5b274511c": {
-      "url": "https://www.infoq.cn/article/FrDlAvNIwkr8ttdvWMCC?utm_source=rss&utm_medium=article",
-      "title": "800 个 MCP Server、5000 个工具，AI 智能体的“微服务危机”来了",
-      "seen_at": "2026-11-19T03:53:49.048959+00:00",
-      "run_date": "2026-11-19"
-    },
-    "a18969e2abeb23953eaf": {
-      "url": "https://www.qbitai.com/2026/11/511071.html",
-      "title": "范式下场做基模了！国产算力全链路训练，双模型同步亮相",
-      "seen_at": "2026-11-19T03:53:49.048959+00:00",
-      "run_date": "2026-11-19"
-    },
-    "0d2d77474c6eb8b456a5": {
-      "url": "https://www.qbitai.com/2026/11/510922.html",
-      "title": "Gemini新模型Neon箭在弦上，网友：遍历元素周期表？",
-      "seen_at": "2026-11-19T03:53:49.048959+00:00",
-      "run_date": "2026-11-19"
-    },
-    "af2fe61c78c777408b6f": {
-      "url": "https://www.infoq.cn/article/NbShAFtZqRSsFrsVu6aj?utm_source=rss&utm_medium=article",
-      "title": "基于昇腾算力的大模型推理加速研究与实践｜AICon北京",
-      "seen_at": "2026-11-19T03:53:49.048959+00:00",
-      "run_date": "2026-11-19"
-    },
-    "6301a3f0492bd9e39acc": {
-      "url": "https://aws.amazon.com/cn/blogs/china/based-on-amazon-bedrock-agentcore-mes-manufacturing-intelligent-practice/",
-      "title": "基于中国区 Amazon Bedrock AgentCore 让 MES 数据”开口说话”：制造业智能体实践",
-      "seen_at": "2026-11-19T03:53:49.048959+00:00",
-      "run_date": "2026-11-19"
-    },
-    "385adb6cea31963c51af": {
-      "url": "https://developer.nvidia.cn/blog/scale-openviking-agent-memory-search-with-nvidia-cuvs-on-dgx-spark/",
-      "title": "在 DGX Spark 上使用 NVIDIA cuVS 扩展 OpenViking 的智能体记忆检索能力",
-      "seen_at": "2026-11-19T03:53:49.048959+00:00",
-      "run_date": "2026-11-19"
-    },
-    "1a03174749dba70f5233": {
-      "url": "https://www.infoq.cn/article/zUC0vHq9xm3BFHSqQlw3?utm_source=rss&utm_medium=article",
-      "title": "纳德拉回应微软首次给工程师发“离场费”：Claude Code 让微软措手不及，二十年 IDE 优势半年动摇",
-      "seen_at": "2026-11-19T03:53:49.048959+00:00",
-      "run_date": "2026-11-19"
-    },
-    "aebb62daa526d7b3c843": {
-      "url": "https://www.infoq.cn/article/4PEbu8cLHkgz0oUF3etE?utm_source=rss&utm_medium=article",
-      "title": "Kubernetes Confidential Containers 获 Fortanix 认证与密钥管理支持",
-      "seen_at": "2026-11-19T03:53:49.048959+00:00",
-      "run_date": "2026-11-19"
-    },
-    "d01ed32056eb2b29fa0d": {
-      "url": "https://www.qbitai.com/2026/11/510914.html",
-      "title": "GPT-6.2难产！OpenAI怕了",
-      "seen_at": "2026-11-19T03:53:49.048959+00:00",
-      "run_date": "2026-11-19"
-    },
-    "2e3d817ef55b5d8ded55": {
-      "url": "https://www.qbitai.com/2026/11/510821.html",
-      "title": "英伟达AMD首次联手押注！Genesis完成A轮融资，估值超230亿",
-      "seen_at": "2026-11-19T03:53:49.048959+00:00",
-      "run_date": "2026-11-19"
-    },
     "7ee51ccf042e43402420": {
       "url": "https://aws.amazon.com/cn/blogs/china/securing-ai-software-development-lifecycle/",
       "title": "技术指南：使用亚马逊云科技 Security Agent 与本地编码智能体（Coding Agent）构建安全的 AI 软件开发生命周期",
@@ -1343,7 +1283,31 @@
       "title": "Laravel for Rust 开放公测：引入异步运行时与编译期安全保障",
       "seen_at": "2026-12-19T01:45:45.396971+00:00",
       "run_date": "2026-12-19"
+    },
+    "58ab68b239072f4daa7f": {
+      "url": "https://www.infoq.cn/article/Zp9qNuFgHAv1DtmMpgqS?utm_source=rss&utm_medium=article",
+      "title": "医疗健康与生命科学领域 Agentic AI 供应商评估的 13 项战略考量 ｜ 技术趋势",
+      "seen_at": "2026-12-20T01:29:56.245827+00:00",
+      "run_date": "2026-12-20"
+    },
+    "e3ba04f64b53d107bf92": {
+      "url": "https://www.infoq.cn/article/OIzG06fr92lwmOs2L2lR?utm_source=rss&utm_medium=article",
+      "title": "移动端 AI 的成本与延迟预算：哪些在本地运行，哪些需要付费调用",
+      "seen_at": "2026-12-20T01:29:56.245827+00:00",
+      "run_date": "2026-12-20"
+    },
+    "18c1c761e00f5f5d5f50": {
+      "url": "https://www.qbitai.com/2026/12/518009.html",
+      "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+      "seen_at": "2026-12-20T01:29:56.245827+00:00",
+      "run_date": "2026-12-20"
+    },
+    "a6fc0e18ae583490c84b": {
+      "url": "https://www.qbitai.com/2026/12/517989.html",
+      "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
+      "seen_at": "2026-12-20T01:29:56.245827+00:00",
+      "run_date": "2026-12-20"
     }
   },
-  "updated_at": "2026-12-19T01:45:45.396971+00:00"
+  "updated_at": "2026-12-20T01:29:56.245827+00:00"
 }

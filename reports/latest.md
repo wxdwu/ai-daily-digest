@@ -1,6 +1,6 @@
-AI Agent 与 AI 最新动态 成为今日焦点
+AI Agent 与大模型成为今日焦点
 
-1. [让 AI Agent 读懂业务：基于 Glue Data Catalog 与 AWS Context 的语义层实践](https://aws.amazon.com/cn/blogs/china/ai-agent-understand-based-on-glue-data-catalog/)
-2. [用 Amazon Bedrock Tool Use 构建可控的对话式业务交互：以茶饮 AI 点单为例](https://aws.amazon.com/cn/blogs/china/amazon-bedrock-tool-use-build-conversational-ai/)
-3. [Hugging Face 推出容器仓库，用于托管 OCI 镜像及模型](https://www.infoq.cn/article/ofixbeYa8lkBqSaSxvZB?utm_source=rss&utm_medium=article)
-4. [Laravel for Rust 开放公测：引入异步运行时与编译期安全保障](https://www.infoq.cn/article/5iZKUCNroi0pSY4u0HXa?utm_source=rss&utm_medium=article)
+1. [医疗健康与生命科学领域 Agentic AI 供应商评估的 13 项战略考量 ｜ 技术趋势](https://www.infoq.cn/article/Zp9qNuFgHAv1DtmMpgqS?utm_source=rss&utm_medium=article)
+2. [移动端 AI 的成本与延迟预算：哪些在本地运行，哪些需要付费调用](https://www.infoq.cn/article/OIzG06fr92lwmOs2L2lR?utm_source=rss&utm_medium=article)
+3. [绷，GPT-6.3 Astra学会汽修了，听声就能修](https://www.qbitai.com/2026/12/518009.html)
+4. [刚刚，谷歌发布新一代Gemini：为并行开发而生](https://www.qbitai.com/2026/12/517989.html)
