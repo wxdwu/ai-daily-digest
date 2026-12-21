@@ -1,6 +1,8 @@
-AI Agent 与大模型成为今日焦点
+大模型与 AI Infra 成为今日焦点
 
-1. [医疗健康与生命科学领域 Agentic AI 供应商评估的 13 项战略考量 ｜ 技术趋势](https://www.infoq.cn/article/Zp9qNuFgHAv1DtmMpgqS?utm_source=rss&utm_medium=article)
-2. [移动端 AI 的成本与延迟预算：哪些在本地运行，哪些需要付费调用](https://www.infoq.cn/article/OIzG06fr92lwmOs2L2lR?utm_source=rss&utm_medium=article)
-3. [绷，GPT-6.3 Astra学会汽修了，听声就能修](https://www.qbitai.com/2026/12/518009.html)
-4. [刚刚，谷歌发布新一代Gemini：为并行开发而生](https://www.qbitai.com/2026/12/517989.html)
+1. [A社对外限速对内放行，下一代Opus不许外人用于大模型预训练](https://www.qbitai.com/2026/12/518018.html)
+2. [乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车](https://www.qbitai.com/2026/12/518072.html)
+3. [多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027](https://www.qbitai.com/2026/12/518027.html)
+4. [e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤](https://www.infoq.cn/article/l3IWvhwXkPbu5GHya80r?utm_source=rss&utm_medium=article)
+5. [AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界](https://www.infoq.cn/article/KXiE4f3RDyxdaekZcblZ?utm_source=rss&utm_medium=article)
+6. [Uber 通过模块化架构和隔离式集群重构广告市场](https://www.infoq.cn/article/7QwoNFONhuBDGP4amrPW?utm_source=rss&utm_medium=article)
