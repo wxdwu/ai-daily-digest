@@ -1,125 +1,5 @@
 {
   "items": {
-    "386233ab8d4c23bbc582": {
-      "url": "https://aws.amazon.com/cn/blogs/china/practice-recommendation-model-harness-design-implement/",
-      "title": "小红书推荐系统的Agentic实践：针对推荐模型自迭代的Harness设计与实现",
-      "seen_at": "2026-11-21T03:35:27.373921+00:00",
-      "run_date": "2026-11-21"
-    },
-    "3916e35119f49040316f": {
-      "url": "https://www.qbitai.com/2026/11/511610.html",
-      "title": "昇腾算力训出了双榜SOTA的具身世界模型，华为云这次想把整套底座开放出来",
-      "seen_at": "2026-11-21T03:35:27.373921+00:00",
-      "run_date": "2026-11-21"
-    },
-    "c71deb4ec0aac6c3b820": {
-      "url": "https://developer.nvidia.cn/blog/build-tool-calling-parsers-in-rust-with-ai-agents/",
-      "title": "使用 AI 智能体在 Rust 中构建工具调用解析器",
-      "seen_at": "2026-11-21T03:35:27.373921+00:00",
-      "run_date": "2026-11-21"
-    },
-    "c9168ed94bfc86a60263": {
-      "url": "https://aws.amazon.com/cn/blogs/china/intelligent-intelligent-payermax-based-on-amazon-omni-enterprise-ai/",
-      "title": "从单个智能体到 100+ 智能体：PayerMax 基于 Amazon Bedrock AgentCore Runtime 构建万象（Omni）企业级 AI 中台",
-      "seen_at": "2026-11-21T03:35:27.373921+00:00",
-      "run_date": "2026-11-21"
-    },
-    "39904b25c31e1c8d54d5": {
-      "url": "https://developer.nvidia.cn/blog/reducing-rollout-bottlenecks-in-reinforcement-learning-with-nvidia-dynamo/",
-      "title": "借助 NVIDIA Dynamo 减少强化学习中的部署瓶颈",
-      "seen_at": "2026-11-21T03:35:27.373921+00:00",
-      "run_date": "2026-11-21"
-    },
-    "18138cd638c0ebbcd328": {
-      "url": "https://aws.amazon.com/cn/blogs/china/based-on-amazon-quick-desktop-aws-for-sap-mcp/",
-      "title": "基于 Amazon Quick Desktop 与 AWS for SAP MCP Server 的智能采购助手方案",
-      "seen_at": "2026-11-21T03:35:27.373921+00:00",
-      "run_date": "2026-11-21"
-    },
-    "1744f248f8b42f6fac63": {
-      "url": "https://developer.nvidia.cn/blog/enabling-real-time-ai-for-scientific-instruments-with-gpu-native-data-acquisition/",
-      "title": "通过 GPU 原生数据采集为科学仪器实现实时 AI",
-      "seen_at": "2026-11-21T03:35:27.373921+00:00",
-      "run_date": "2026-11-21"
-    },
-    "9acb1291eb718d4a6e98": {
-      "url": "https://www.infoq.cn/article/S4LH5Z9zcbLokm5uNSKR?utm_source=rss&utm_medium=article",
-      "title": "谷歌发布用于机器人控制、仿真和策略优化的 Gemini 4 Argon",
-      "seen_at": "2026-11-21T03:35:27.373921+00:00",
-      "run_date": "2026-11-21"
-    },
-    "ce2afac79c3650a16787": {
-      "url": "https://www.infoq.cn/article/tDxNggErsJNeb53ZkYeF?utm_source=rss&utm_medium=article",
-      "title": "“美国大豆包”又发新模型，Neon 接入 Antigravity 后编程解题率升至三倍多",
-      "seen_at": "2026-11-21T03:35:27.373921+00:00",
-      "run_date": "2026-11-21"
-    },
-    "70796cd46807d8f49c06": {
-      "url": "https://www.infoq.cn/article/LCqRiGDSeMBfXo4iktdA?utm_source=rss&utm_medium=article",
-      "title": "华为云开源昇腾原生具身世界模型CloudRobo-WM1.2，两项评测均列第一",
-      "seen_at": "2026-11-21T03:35:27.373921+00:00",
-      "run_date": "2026-11-21"
-    },
-    "4b4e3b00ff90cf0ef1b7": {
-      "url": "https://www.qbitai.com/2026/11/511779.html",
-      "title": "GPT-6.2 Astra再次暴击具身模型：16项任务成功率较GPT-6 Astra翻倍",
-      "seen_at": "2026-11-22T02:42:55.355262+00:00",
-      "run_date": "2026-11-22"
-    },
-    "076d711c901308fbaff4": {
-      "url": "https://www.infoq.cn/article/TrWuo2vEZRl2xB2XXZNX?utm_source=rss&utm_medium=article",
-      "title": "智能体 AI 架构：当前挑战与未来机遇",
-      "seen_at": "2026-11-22T02:42:55.355262+00:00",
-      "run_date": "2026-11-22"
-    },
-    "bada46eaafcfd8f24ec5": {
-      "url": "https://www.infoq.cn/article/6swrOq5xUXwVqrREwJwc?utm_source=rss&utm_medium=article",
-      "title": "Entire Git Forge：面向编码智能体重构 Git 协作方式",
-      "seen_at": "2026-11-22T02:42:55.355262+00:00",
-      "run_date": "2026-11-22"
-    },
-    "f09ca7e9b55d37f72a44": {
-      "url": "https://www.qbitai.com/2026/11/511570.html",
-      "title": "刚刚，DeepSeek V1作者创业项目曝光：开源Agent",
-      "seen_at": "2026-11-22T02:42:55.355262+00:00",
-      "run_date": "2026-11-22"
-    },
-    "6a3b45b07f868fbed152": {
-      "url": "https://www.qbitai.com/2026/11/511727.html",
-      "title": "黎曼猜想被证明？！Claude加持，34岁数学家放出Lean证明",
-      "seen_at": "2026-11-22T02:42:55.355262+00:00",
-      "run_date": "2026-11-22"
-    },
-    "3e11fe5258ff6291ff9d": {
-      "url": "https://www.qbitai.com/2026/11/511757.html",
-      "title": "姚顺雨和混元团队上Reddit答网友，Hy小模型已进路线图",
-      "seen_at": "2026-11-22T02:42:55.355262+00:00",
-      "run_date": "2026-11-22"
-    },
-    "5da69c13b378332ba899": {
-      "url": "https://www.qbitai.com/2026/11/511722.html",
-      "title": "美国AI音乐巨头进军视频生成，底层模型来自中国MiniMax",
-      "seen_at": "2026-11-22T02:42:55.355262+00:00",
-      "run_date": "2026-11-22"
-    },
-    "633fdb2c2c97a9525128": {
-      "url": "https://aws.amazon.com/cn/blogs/china/using-aws-continuum-intelligent-agent-security/",
-      "title": "使用 AWS Continuum 对智能家居 Agent 进行安全审核与渗透测试的实践",
-      "seen_at": "2026-11-22T02:42:55.355262+00:00",
-      "run_date": "2026-11-22"
-    },
-    "47f8c0b43405ef64c424": {
-      "url": "https://www.infoq.cn/article/AH8deOIGb5hMHRPIKfrf?utm_source=rss&utm_medium=article",
-      "title": "Grab 通过安全策略应对 AI 生成代码变更激增，提升移动端 App 稳定性",
-      "seen_at": "2026-11-22T02:42:55.355262+00:00",
-      "run_date": "2026-11-22"
-    },
-    "70d21222979af0ed0f89": {
-      "url": "https://www.infoq.cn/article/ENG8g3E0RX3IiuvgD7BG?utm_source=rss&utm_medium=article",
-      "title": "OpenBSD 8.0 带来了更广泛的硬件支持、安全性增强以及虚拟化改进",
-      "seen_at": "2026-11-22T02:42:55.355262+00:00",
-      "run_date": "2026-11-22"
-    },
     "77d02d434e52606aadb5": {
       "url": "https://www.infoq.cn/article/721YPdyIZ1D8xz20D22C?utm_source=rss&utm_medium=article",
       "title": "智能体身份国际标准化：体系布局与研制实践｜AICon北京",
@@ -1283,7 +1163,55 @@
       "title": "Uber 通过模块化架构和隔离式集群重构广告市场",
       "seen_at": "2026-12-21T01:38:36.359829+00:00",
       "run_date": "2026-12-21"
+    },
+    "05155b80c611bf6e9566": {
+      "url": "https://www.qbitai.com/2026/12/518294.html",
+      "title": "AI Coding的下一站，是一块电路板！Codex、Claude Code都来交卷了",
+      "seen_at": "2026-12-22T03:35:41.536558+00:00",
+      "run_date": "2026-12-22"
+    },
+    "c513782fef8ee1b29d6f": {
+      "url": "https://www.qbitai.com/2026/12/518477.html",
+      "title": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
+      "seen_at": "2026-12-22T03:35:41.536558+00:00",
+      "run_date": "2026-12-22"
+    },
+    "329b6ef25a375c86d630": {
+      "url": "https://www.qbitai.com/2026/12/518289.html",
+      "title": "小冰之父李笛新作实测：4B端侧模型搭多智能体Harness，30日留存跑出40%+",
+      "seen_at": "2026-12-22T03:35:41.536558+00:00",
+      "run_date": "2026-12-22"
+    },
+    "d1d597f4cfa8033f3021": {
+      "url": "https://www.qbitai.com/2026/12/518337.html",
+      "title": "GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方",
+      "seen_at": "2026-12-22T03:35:41.536558+00:00",
+      "run_date": "2026-12-22"
+    },
+    "b867512fbaaa921f1653": {
+      "url": "https://www.qbitai.com/2026/12/518444.html",
+      "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
+      "seen_at": "2026-12-22T03:35:41.536558+00:00",
+      "run_date": "2026-12-22"
+    },
+    "52d1b09fc79c7df0149c": {
+      "url": "https://www.infoq.cn/article/awKoOkaWGVcITkXvIsuP?utm_source=rss&utm_medium=article",
+      "title": "智能体时代的企业安全：安全生态如何进一步演进 ｜ 技术趋势",
+      "seen_at": "2026-12-22T03:35:41.536558+00:00",
+      "run_date": "2026-12-22"
+    },
+    "29a7360313a47f5f7daf": {
+      "url": "https://www.infoq.cn/article/csTVArQW6fRJZY6gIGps?utm_source=rss&utm_medium=article",
+      "title": "谷歌 AI 大地震内幕曝光：布林开会分算力，Gemini 三位技术负责人一个都没来，后来一个都没留下",
+      "seen_at": "2026-12-22T03:35:41.536558+00:00",
+      "run_date": "2026-12-22"
+    },
+    "e4bbafe18bacd2fb7109": {
+      "url": "https://aws.amazon.com/cn/blogs/china/amazon-quick-empowerment-engineering/",
+      "title": "Amazon Quick 赋能工程建筑行业实践系列——使用自然语言绘制工程图纸",
+      "seen_at": "2026-12-22T03:35:41.536558+00:00",
+      "run_date": "2026-12-22"
     }
   },
-  "updated_at": "2026-12-21T01:38:36.359829+00:00"
+  "updated_at": "2026-12-22T03:35:41.536558+00:00"
 }
