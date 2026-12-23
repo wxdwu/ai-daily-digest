@@ -1211,7 +1211,67 @@
       "title": "Amazon Quick 赋能工程建筑行业实践系列——使用自然语言绘制工程图纸",
       "seen_at": "2026-12-22T03:35:41.536558+00:00",
       "run_date": "2026-12-22"
+    },
+    "3466e73827e488f2ddee": {
+      "url": "https://aws.amazon.com/cn/blogs/china/gpu-on-aws-efa-best-practices-part3-training-inference-efa-moe-node/",
+      "title": "GPU on AWS EFA 最佳实践（三）：训练与推理中的 EFA——确认用对、瓶颈判断与 MoE 跨节点延迟",
+      "seen_at": "2026-12-23T02:58:36.768881+00:00",
+      "run_date": "2026-12-23"
+    },
+    "6a3de9747aded0cc8435": {
+      "url": "https://www.infoq.cn/article/Gc4ii4vamJ46Wq0ozmhI?utm_source=rss&utm_medium=article",
+      "title": "被大模型折腾了一年，Linux“二号人物”坦言：Al 翻出几十年的旧账，接下来18个月会很难熬",
+      "seen_at": "2026-12-23T02:58:36.768881+00:00",
+      "run_date": "2026-12-23"
+    },
+    "8ae04a0737d4bd634848": {
+      "url": "https://www.qbitai.com/2026/12/518900.html",
+      "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
+      "seen_at": "2026-12-23T02:58:36.768881+00:00",
+      "run_date": "2026-12-23"
+    },
+    "c40733843975339a0c71": {
+      "url": "https://www.infoq.cn/article/H21wO3GraCPdQU783uOc?utm_source=rss&utm_medium=article",
+      "title": "LinkedIn 在 50 万台裸金属服务器上运行自托管 Kubernetes",
+      "seen_at": "2026-12-23T02:58:36.768881+00:00",
+      "run_date": "2026-12-23"
+    },
+    "a88d85aae7e80b61430d": {
+      "url": "https://www.qbitai.com/2026/12/518764.html",
+      "title": "获中国信通院权威认可！无问芯穹通过Token服务安全可信专项评测",
+      "seen_at": "2026-12-23T02:58:36.768881+00:00",
+      "run_date": "2026-12-23"
+    },
+    "a64dd1db8fd42fcc9256": {
+      "url": "https://www.infoq.cn/article/7KuQjT5O5XjlqWUC0cK8?utm_source=rss&utm_medium=article",
+      "title": "Anthropic 敦促开发者从智能体治理框架中移除过时的结构",
+      "seen_at": "2026-12-23T02:58:36.768881+00:00",
+      "run_date": "2026-12-23"
+    },
+    "24e06b054a11b8fec68b": {
+      "url": "https://www.infoq.cn/article/v697jzVFC2VAusJpOJRf?utm_source=rss&utm_medium=article",
+      "title": "Opus 5.6 性能跑赢一切，但开发者等来了更多限制：还继续DeClaude吗？",
+      "seen_at": "2026-12-23T02:58:36.768881+00:00",
+      "run_date": "2026-12-23"
+    },
+    "52c28ab666f97205fce8": {
+      "url": "https://www.qbitai.com/2026/12/518852.html",
+      "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
+      "seen_at": "2026-12-23T02:58:36.768881+00:00",
+      "run_date": "2026-12-23"
+    },
+    "a1db39bb2ec0baf66779": {
+      "url": "https://www.infoq.cn/article/bPHltVoVezC99VZZu5gy?utm_source=rss&utm_medium=article",
+      "title": "Codex开始拆掉“拐杖”：一句“干一周”，模型真能自己跑到底?",
+      "seen_at": "2026-12-23T02:58:36.768881+00:00",
+      "run_date": "2026-12-23"
+    },
+    "4a2b23a4d48f6866b795": {
+      "url": "https://www.qbitai.com/2026/12/518786.html",
+      "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
+      "seen_at": "2026-12-23T02:58:36.768881+00:00",
+      "run_date": "2026-12-23"
     }
   },
-  "updated_at": "2026-12-22T03:35:41.536558+00:00"
+  "updated_at": "2026-12-23T02:58:36.768881+00:00"
 }
