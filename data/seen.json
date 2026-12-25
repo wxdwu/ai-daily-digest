@@ -1,47 +1,5 @@
 {
   "items": {
-    "05539db93c02d955f503": {
-      "url": "https://www.qbitai.com/2026/11/512195.html",
-      "title": "实测：1450亿参数塞进笔记本，每秒狂飙80+Token！国产端侧大模型杀疯了",
-      "seen_at": "2026-11-24T06:32:25.610625+00:00",
-      "run_date": "2026-11-24"
-    },
-    "ca4666c50e8a2185f6d9": {
-      "url": "https://aws.amazon.com/cn/blogs/china/agentcore-runtime-managed-elastic-system-one/",
-      "title": "AgentCore Runtime 托管的弹性 System One Laya 模型应用",
-      "seen_at": "2026-11-24T06:32:25.610625+00:00",
-      "run_date": "2026-11-24"
-    },
-    "41a98d605f97e0139c20": {
-      "url": "https://www.qbitai.com/2026/11/512305.html",
-      "title": "释放AI与出海强预期，近1500人参与亿邦产业互联网年会暨首届产业智能体大会",
-      "seen_at": "2026-11-24T06:32:25.610625+00:00",
-      "run_date": "2026-11-24"
-    },
-    "b445792d631a3f9256f8": {
-      "url": "https://www.qbitai.com/2026/11/512004.html",
-      "title": "“Agent版arXiv”来了！936个智能体12个星期狂发近千篇论文，连同行评议都整上了",
-      "seen_at": "2026-11-24T06:32:25.610625+00:00",
-      "run_date": "2026-11-24"
-    },
-    "93988697abe0ae22328f": {
-      "url": "https://www.qbitai.com/2026/11/512017.html",
-      "title": "蚂蚁医疗健康AI五连发！开源、本地部署、望闻问切全安排上了",
-      "seen_at": "2026-11-24T06:32:25.610625+00:00",
-      "run_date": "2026-11-24"
-    },
-    "6a10b355cf0bdc8b15c6": {
-      "url": "https://www.qbitai.com/2026/11/512264.html",
-      "title": "具身行业，终于等来了自己的通用智能时刻",
-      "seen_at": "2026-11-24T06:32:25.610625+00:00",
-      "run_date": "2026-11-24"
-    },
-    "a4b040049b82d18aedca": {
-      "url": "https://www.infoq.cn/article/dzgleaOZ3ILx5cztUtXw?utm_source=rss&utm_medium=article",
-      "title": "Agent 想用但不敢用？百度智能云企业级 Agent 安全落地实践",
-      "seen_at": "2026-11-24T06:32:25.610625+00:00",
-      "run_date": "2026-11-24"
-    },
     "9c703c14cbf13e8d7734": {
       "url": "https://www.infoq.cn/article/vaEUVvWD9AIaFXZhzSMH?utm_source=rss&utm_medium=article",
       "title": "Pinterest 让大模型取代多阶段聚类，但最大的提速来自“少推理”",
@@ -1307,7 +1265,49 @@
       "title": "摩尔线程MDC 2026即将开幕：S6000冲刺十万卡训练，“庐山”剑指大显存",
       "seen_at": "2026-12-24T02:57:07.593910+00:00",
       "run_date": "2026-12-24"
+    },
+    "24993d82eb8caf74f49d": {
+      "url": "https://aws.amazon.com/cn/blogs/china/training-deploy-jev-model/",
+      "title": "在亚马逊云科技上训练与部署 Jev 式决策模型",
+      "seen_at": "2026-12-25T02:49:27.157838+00:00",
+      "run_date": "2026-12-25"
+    },
+    "57f620d0ac17115b257a": {
+      "url": "https://www.qbitai.com/2026/12/519214.html",
+      "title": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
+      "seen_at": "2026-12-25T02:49:27.157838+00:00",
+      "run_date": "2026-12-25"
+    },
+    "7e554973ad82c178e3b3": {
+      "url": "https://aws.amazon.com/cn/blogs/china/opensearch-mcp-apps-ai-conversational-table/",
+      "title": "用 OpenSearch MCP Apps 在 AI 对话中查数据、看交互图表",
+      "seen_at": "2026-12-25T02:49:27.157838+00:00",
+      "run_date": "2026-12-25"
+    },
+    "a1a2fb03b0e64fd87542": {
+      "url": "https://www.qbitai.com/2026/12/519147.html",
+      "title": "Claude Code之父自曝已告别命令行",
+      "seen_at": "2026-12-25T02:49:27.157838+00:00",
+      "run_date": "2026-12-25"
+    },
+    "5351ec768b69ab548b8c": {
+      "url": "https://www.qbitai.com/2026/12/519077.html",
+      "title": "告别文档苦力！智能体接手用例编写，工程师回归实车测试",
+      "seen_at": "2026-12-25T02:49:27.157838+00:00",
+      "run_date": "2026-12-25"
+    },
+    "17604a5707f959d2be73": {
+      "url": "https://www.infoq.cn/article/rWkOEexC2tmBTze1BQKB?utm_source=rss&utm_medium=article",
+      "title": "刘知远预判 2027 年 AI 三大转向！面壁智能让AI从零写训练框架：端侧 RSI 或在 2028 年出现",
+      "seen_at": "2026-12-25T02:49:27.157838+00:00",
+      "run_date": "2026-12-25"
+    },
+    "63a64e07055968f61f9e": {
+      "url": "https://www.infoq.cn/article/UNrf3QuU4K9goh9m5OFw?utm_source=rss&utm_medium=article",
+      "title": "AI 开发中的伦理与监管差异",
+      "seen_at": "2026-12-25T02:49:27.157838+00:00",
+      "run_date": "2026-12-25"
     }
   },
-  "updated_at": "2026-12-24T02:57:07.593910+00:00"
+  "updated_at": "2026-12-25T02:49:27.157838+00:00"
 }
