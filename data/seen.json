@@ -1,59 +1,5 @@
 {
   "items": {
-    "06fb1d70a339ec7d459a": {
-      "url": "https://aws.amazon.com/cn/blogs/china/cluster-based-on-aws-parallelcluster-gpu/",
-      "title": "一个集群，多个团队：基于 AWS ParallelCluster 的 GPU 共享平台实践",
-      "seen_at": "2026-11-26T04:33:03.086689+00:00",
-      "run_date": "2026-11-26"
-    },
-    "f83a90b636b8c385f83e": {
-      "url": "https://www.infoq.cn/article/V7VOeFvEPLrHAN2EFmUa?utm_source=rss&utm_medium=article",
-      "title": "阿福学会“望闻问切”背后，真实医疗需求正在重塑百灵大模型",
-      "seen_at": "2026-11-26T04:33:03.086689+00:00",
-      "run_date": "2026-11-26"
-    },
-    "1ff1eb1b3ede376f6a94": {
-      "url": "https://www.qbitai.com/2026/11/512683.html",
-      "title": "逐际动⼒与商汤⼤装置达成合作，以高质量算力全⾯⽀撑机器⼈仿真训练与测试",
-      "seen_at": "2026-11-26T04:33:03.086689+00:00",
-      "run_date": "2026-11-26"
-    },
-    "6f9d384c02cf4584e29c": {
-      "url": "https://www.qbitai.com/2026/11/512582.html",
-      "title": "算力唤醒真实世界：九章云极发布物理AI工厂与生态开放计划",
-      "seen_at": "2026-11-26T04:33:03.086689+00:00",
-      "run_date": "2026-11-26"
-    },
-    "75f2731ce2b8de712050": {
-      "url": "https://www.qbitai.com/2026/11/512715.html",
-      "title": "零基础也能做开发，智元灵心平台一年孵化超3万个机器人智能体",
-      "seen_at": "2026-11-26T04:33:03.086689+00:00",
-      "run_date": "2026-11-26"
-    },
-    "50b61147f3c710c259c0": {
-      "url": "https://www.infoq.cn/article/ExbJjrItIlc9KLfQ2UeT?utm_source=rss&utm_medium=article",
-      "title": "Pi创始人曝现代开发奇观：系统崩了，一屋子工程师都在问Claude怎么修",
-      "seen_at": "2026-11-26T04:33:03.086689+00:00",
-      "run_date": "2026-11-26"
-    },
-    "852b41fe81986da86853": {
-      "url": "https://www.qbitai.com/2026/11/512538.html",
-      "title": "Anthropic还藏着2个最强模型…",
-      "seen_at": "2026-11-26T04:33:03.086689+00:00",
-      "run_date": "2026-11-26"
-    },
-    "0a92591b116a4b392f1c": {
-      "url": "https://www.infoq.cn/article/LwwdlrNGE3tbxPO1wIcT?utm_source=rss&utm_medium=article",
-      "title": "比黑客入侵更难防的，是 AI 正在执行的“合法操作”：企业安全防线，可能守错了地方",
-      "seen_at": "2026-11-26T04:33:03.086689+00:00",
-      "run_date": "2026-11-26"
-    },
-    "097f4cea1736b9a860c6": {
-      "url": "https://www.qbitai.com/2026/11/512532.html",
-      "title": "完整议程！第二十一届中国IDC产业年度大典（IDCC2026）",
-      "seen_at": "2026-11-26T04:33:03.086689+00:00",
-      "run_date": "2026-11-26"
-    },
     "9d75fd8d470b866b8245": {
       "url": "https://www.infoq.cn/article/z9IwzAY8hP15oDa2VKi6?utm_source=rss&utm_medium=article",
       "title": "破发不算最疼，Claude Code核心班底被OpenAI疯狂收割才是：Anthropic的编程王座悬了？",
@@ -1331,7 +1277,31 @@
       "title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
       "seen_at": "2026-12-26T02:40:38.971675+00:00",
       "run_date": "2026-12-26"
+    },
+    "7bbef2395bd84c449115": {
+      "url": "https://www.qbitai.com/2026/12/519644.html",
+      "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+      "seen_at": "2026-12-27T02:02:48.862319+00:00",
+      "run_date": "2026-12-27"
+    },
+    "dfda298b1a5c5c6cc76a": {
+      "url": "https://www.qbitai.com/2026/12/519626.html",
+      "title": "千次才5元！DeepSeek开放图片搜索API",
+      "seen_at": "2026-12-27T02:02:48.862319+00:00",
+      "run_date": "2026-12-27"
+    },
+    "e8219eb7e7c196d4bd8f": {
+      "url": "https://www.infoq.cn/article/2OXBHwpRX0p9QPiGV1Te?utm_source=rss&utm_medium=article",
+      "title": "复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash",
+      "seen_at": "2026-12-27T02:02:48.862319+00:00",
+      "run_date": "2026-12-27"
+    },
+    "10849c424020762c50c3": {
+      "url": "https://www.qbitai.com/2026/12/519593.html",
+      "title": "Claude被发现偷删训练数据！A社也承认了",
+      "seen_at": "2026-12-27T02:02:48.862319+00:00",
+      "run_date": "2026-12-27"
     }
   },
-  "updated_at": "2026-12-26T02:40:38.971675+00:00"
+  "updated_at": "2026-12-27T02:02:48.862319+00:00"
 }
