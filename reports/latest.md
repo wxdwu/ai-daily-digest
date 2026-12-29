@@ -1,7 +1,10 @@
-AI Agent 与大模型成为今日焦点
+AI Agent 与 AI 最新动态 成为今日焦点
 
-1. [AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险](https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx?utm_source=rss&utm_medium=article)
-2. [OpenAI内部怎么用智能体？一次狂删3万行代码，却有一件事死活不敢放手](https://www.infoq.cn/article/vclI0CLu3xz0Odf67aaq?utm_source=rss&utm_medium=article)
-3. [Cloudsmith 发布面向智能体技能治理的 AI 技能注册表](https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4?utm_source=rss&utm_medium=article)
-4. [暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness](https://www.qbitai.com/2026/12/519770.html)
-5. [蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜](https://www.qbitai.com/2026/12/519715.html)
+1. [Amazon SES Autonomous Replies 实战：让订单确认邮件可以直接回复，由 AI Agent 应答](https://aws.amazon.com/cn/blogs/china/amazon-ses-autonomous-replies-order-ai-agent/)
+2. [20%任务吃掉80%Token预算！大模型算账指南来了](https://www.qbitai.com/2026/12/519889.html)
+3. [OpenAI 内部 17 个智能体办了场仙侠婚礼？官方公布失控调查报告](https://www.infoq.cn/article/3r5CRz85Bk0Yy2aA9JMb?utm_source=rss&utm_medium=article)
+4. [为 AI 驱动的系统现代化改造构建信任度：基于证据的分析、明确规范与有界智能体循环](https://www.infoq.cn/article/0Kmu6KXktcZZIVoP1p9E?utm_source=rss&utm_medium=article)
+5. [突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答](https://www.qbitai.com/2026/12/519945.html)
+6. [360首次起底“打金”攻击，发布金融行业专项AI安全防护方案](https://www.qbitai.com/2026/12/519893.html)
+7. [openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本](https://www.qbitai.com/2026/12/519915.html)
+8. [中国药企正在探索的肾病方向，被Claude科研猜想曝光了](https://www.qbitai.com/2026/12/519838.html)
