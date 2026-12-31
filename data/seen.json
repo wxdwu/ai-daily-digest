@@ -1,29 +1,5 @@
 {
   "items": {
-    "840ee6201c80c5bf881d": {
-      "url": "https://www.qbitai.com/2026/11/513627.html",
-      "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
-      "seen_at": "2026-11-30T03:49:12.366508+00:00",
-      "run_date": "2026-11-30"
-    },
-    "c71efc69d02c24f7c859": {
-      "url": "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7?utm_source=rss&utm_medium=article",
-      "title": "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
-      "seen_at": "2026-11-30T03:49:12.366508+00:00",
-      "run_date": "2026-11-30"
-    },
-    "643be36416e25f3533cb": {
-      "url": "https://www.infoq.cn/article/SIbrDUHW0RWVoNaKDGbA?utm_source=rss&utm_medium=article",
-      "title": "微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端",
-      "seen_at": "2026-11-30T03:49:12.366508+00:00",
-      "run_date": "2026-11-30"
-    },
-    "f9c893d0eacaa51bd659": {
-      "url": "https://www.qbitai.com/2026/11/513642.html",
-      "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
-      "seen_at": "2026-11-30T03:49:12.366508+00:00",
-      "run_date": "2026-11-30"
-    },
     "63f9ac4055acc843af54": {
       "url": "https://www.qbitai.com/2026/12/514239.html",
       "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
@@ -1307,7 +1283,67 @@
       "title": "全球首个通用物理基础模型！仿真提速1000倍，打通设计、仿真、制造全闭环",
       "seen_at": "2026-12-30T03:06:29.855374+00:00",
       "run_date": "2026-12-30"
+    },
+    "7d4ecd43ce74d2340e14": {
+      "url": "https://aws.amazon.com/cn/blogs/china/amazon-quick-build-enterprise-ai-agentic/",
+      "title": "以 Amazon Quick 构建企业 AI Agentic 中台：架构设计与场景实践",
+      "seen_at": "2026-12-31T03:12:52.581725+00:00",
+      "run_date": "2026-12-31"
+    },
+    "ddcea672e0a4af21b72e": {
+      "url": "https://www.infoq.cn/article/NuCCUO7UDhaJf3vQlovS?utm_source=rss&utm_medium=article",
+      "title": "Anthropic 工程负责人警告：大模型每升级一次，就有一批创业公司消失",
+      "seen_at": "2026-12-31T03:12:52.581725+00:00",
+      "run_date": "2026-12-31"
+    },
+    "ad598b4a1d4f20de6811": {
+      "url": "https://www.infoq.cn/article/RaY62YGCUvPPq8Pa9aUC?utm_source=rss&utm_medium=article",
+      "title": "国芯训国模！摩尔线程发布旗舰 GPU S6000：DeepSeek 跑出 480 Token/s，万亿科学模型已开训",
+      "seen_at": "2026-12-31T03:12:52.581725+00:00",
+      "run_date": "2026-12-31"
+    },
+    "9e915ab949d86f92b330": {
+      "url": "https://www.qbitai.com/2026/12/520085.html",
+      "title": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
+      "seen_at": "2026-12-31T03:12:52.581725+00:00",
+      "run_date": "2026-12-31"
+    },
+    "f3fe0d9382720f477225": {
+      "url": "https://www.qbitai.com/2026/12/520043.html",
+      "title": "OpenAI 初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替人写代码",
+      "seen_at": "2026-12-31T03:12:52.581725+00:00",
+      "run_date": "2026-12-31"
+    },
+    "7481441c6274dfbc3d0e": {
+      "url": "https://www.infoq.cn/article/N3zC0SC8Y2pIEOyZytka?utm_source=rss&utm_medium=article",
+      "title": "周鸿祎：未来网络攻击数量或增十倍以上，支付行业须从“人看告警”转向智能体自主作战",
+      "seen_at": "2026-12-31T03:12:52.581725+00:00",
+      "run_date": "2026-12-31"
+    },
+    "bce71f7e596e05034013": {
+      "url": "https://www.infoq.cn/article/8xlyYhoZUpMfGU5ZyjFh?utm_source=rss&utm_medium=article",
+      "title": "Copilot Fusion 优化智能体编码任务的每一轮交互以降低成本",
+      "seen_at": "2026-12-31T03:12:52.581725+00:00",
+      "run_date": "2026-12-31"
+    },
+    "f731f07196b043598581": {
+      "url": "https://www.infoq.cn/article/YrjlVQZS8Esh5rDwIa7b?utm_source=rss&utm_medium=article",
+      "title": "TanStack Start 1.0 稳定版发布，主打显式 API 及 5.5 倍的 SSR 吞吐量提升",
+      "seen_at": "2026-12-31T03:12:52.581725+00:00",
+      "run_date": "2026-12-31"
+    },
+    "8500bf20e83bec4b625c": {
+      "url": "https://www.qbitai.com/2026/12/520127.html",
+      "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
+      "seen_at": "2026-12-31T03:12:52.581725+00:00",
+      "run_date": "2026-12-31"
+    },
+    "37f14b6f471ea9477c48": {
+      "url": "https://www.qbitai.com/2026/12/520049.html",
+      "title": "A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密",
+      "seen_at": "2026-12-31T03:12:52.581725+00:00",
+      "run_date": "2026-12-31"
     }
   },
-  "updated_at": "2026-12-30T03:06:29.855374+00:00"
+  "updated_at": "2026-12-31T03:12:52.581725+00:00"
 }
