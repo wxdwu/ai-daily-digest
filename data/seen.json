@@ -1,53 +1,5 @@
 {
   "items": {
-    "63f9ac4055acc843af54": {
-      "url": "https://www.qbitai.com/2026/12/514239.html",
-      "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
-      "seen_at": "2026-12-01T11:17:25.046196+00:00",
-      "run_date": "2026-12-01"
-    },
-    "4f5cad5545175c741aad": {
-      "url": "https://www.qbitai.com/2026/12/514071.html",
-      "title": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
-      "seen_at": "2026-12-01T11:17:25.046196+00:00",
-      "run_date": "2026-12-01"
-    },
-    "24b074f585c47a618e46": {
-      "url": "https://www.qbitai.com/2026/12/514133.html",
-      "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
-      "seen_at": "2026-12-01T11:17:25.046196+00:00",
-      "run_date": "2026-12-01"
-    },
-    "f7fee89b5fe85e085f69": {
-      "url": "https://blogs.nvidia.cn/blog/local-ai-openshell-rtx-spark-gtc-dc/",
-      "title": "NVIDIA 本地 AI 最新进展：8 台 DGX Spark 组建集群，NVIDIA RTX Spark 系统现可运行 Linux 实验性发行版",
-      "seen_at": "2026-12-01T11:17:25.046196+00:00",
-      "run_date": "2026-12-01"
-    },
-    "967402cf59bd275586f6": {
-      "url": "https://www.qbitai.com/2026/12/514115.html",
-      "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
-      "seen_at": "2026-12-01T11:17:25.046196+00:00",
-      "run_date": "2026-12-01"
-    },
-    "26130daf0576b8f5c4b5": {
-      "url": "https://www.infoq.cn/article/1t8iBPzjiZ2yAixeRQt7?utm_source=rss&utm_medium=article",
-      "title": "智能体系统的风险归因与防御｜AICon北京",
-      "seen_at": "2026-12-01T11:17:25.046196+00:00",
-      "run_date": "2026-12-01"
-    },
-    "edd7af1f8e1022071272": {
-      "url": "https://www.qbitai.com/2026/11/513919.html",
-      "title": "70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时",
-      "seen_at": "2026-12-01T11:17:25.046196+00:00",
-      "run_date": "2026-12-01"
-    },
-    "cab73f6ca0078ad2970c": {
-      "url": "https://www.infoq.cn/article/y4HX42UICFaJpPV1rkhE?utm_source=rss&utm_medium=article",
-      "title": "模型学会了用户意图，还是记住了房源？Airbnb 的评估引发质疑",
-      "seen_at": "2026-12-01T11:17:25.046196+00:00",
-      "run_date": "2026-12-01"
-    },
     "e983c20092adb5e6a8cb": {
       "url": "https://www.qbitai.com/2026/12/514404.html",
       "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
@@ -1343,7 +1295,67 @@
       "title": "A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密",
       "seen_at": "2026-12-31T03:12:52.581725+00:00",
       "run_date": "2026-12-31"
+    },
+    "a76fab6339d66f885548": {
+      "url": "https://www.qbitai.com/2026/12/520408.html",
+      "title": "这年头具身大模型的就业面，属实有点广了啊…",
+      "seen_at": "2027-01-01T03:21:18.362514+00:00",
+      "run_date": "2027-01-01"
+    },
+    "2e2fc95d8e20a6b6f00f": {
+      "url": "https://www.infoq.cn/article/EKrP3lY7L47yR1dtyWE4?utm_source=rss&utm_medium=article",
+      "title": "谷歌两款 Gemini 4 模型代码被盗，FBI 介入调查！",
+      "seen_at": "2027-01-01T03:21:18.362514+00:00",
+      "run_date": "2027-01-01"
+    },
+    "509a52cec9a228ea1993": {
+      "url": "https://www.qbitai.com/2026/12/520277.html",
+      "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+      "seen_at": "2027-01-01T03:21:18.362514+00:00",
+      "run_date": "2027-01-01"
+    },
+    "0daafb9352e49232a3cc": {
+      "url": "https://www.infoq.cn/article/1CCtH8w6FjaAp2PvQeQH?utm_source=rss&utm_medium=article",
+      "title": "Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤",
+      "seen_at": "2027-01-01T03:21:18.362514+00:00",
+      "run_date": "2027-01-01"
+    },
+    "f267b44f11b2b9f5a948": {
+      "url": "https://www.infoq.cn/article/Sa38hhtJwuwAYudziL4m?utm_source=rss&utm_medium=article",
+      "title": "Storybook 11 正式发布：新增智能体能力、CSF 4 Factory API 与无界面 CLI",
+      "seen_at": "2027-01-01T03:21:18.362514+00:00",
+      "run_date": "2027-01-01"
+    },
+    "a5140a0529ebb1717aef": {
+      "url": "https://www.qbitai.com/2026/12/520306.html",
+      "title": "国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo",
+      "seen_at": "2027-01-01T03:21:18.362514+00:00",
+      "run_date": "2027-01-01"
+    },
+    "b970ebf9e4d5a282fe60": {
+      "url": "https://www.infoq.cn/article/woy6ADjyrJWsIpXw2T9X?utm_source=rss&utm_medium=article",
+      "title": "微软给 10 亿人推了个用 Claude 一周 vibe 出来的 Win11 内置应用",
+      "seen_at": "2027-01-01T03:21:18.362514+00:00",
+      "run_date": "2027-01-01"
+    },
+    "9e183847ccc68299ecb6": {
+      "url": "https://www.infoq.cn/article/5MHtytkAWgEo4byTUXF3?utm_source=rss&utm_medium=article",
+      "title": "Coding Agent 跨界杀疯了：OpenAI 华人研究员用一行代码攻克灵巧手转笔难题",
+      "seen_at": "2027-01-01T03:21:18.362514+00:00",
+      "run_date": "2027-01-01"
+    },
+    "1f22e15513b133e5ba3c": {
+      "url": "https://www.infoq.cn/article/LWhIeowfm2E22L6jO2wg?utm_source=rss&utm_medium=article",
+      "title": "微软只开源权重，Tiiny 连训练流水线也公开了：4B 编程 Agent 再现突破",
+      "seen_at": "2027-01-01T03:21:18.362514+00:00",
+      "run_date": "2027-01-01"
+    },
+    "c44e564525fc64ca7ccf": {
+      "url": "https://www.qbitai.com/2026/12/520317.html",
+      "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+      "seen_at": "2027-01-01T03:21:18.362514+00:00",
+      "run_date": "2027-01-01"
     }
   },
-  "updated_at": "2026-12-31T03:12:52.581725+00:00"
+  "updated_at": "2027-01-01T03:21:18.362514+00:00"
 }
